@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style Journal — VINCULO DE AMOR</title>
+  <meta name="description" content="Editorial stories on architectural streetwear, 320 GSM heavyweight cotton, Shibuya spaces, and ambient soundtracks." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP ANNOUNCEMENT TICKER -->
+  <div class="top-ticker">
+    <span>COMPLIMENTARY WORLDWIDE EXPRESS SHIPPING ON ORDERS OVER $150 &bull; AUTUMN / WINTER 2026 ARCHIVE AVAILABLE</span>
+    <a href="collections.html">EXPLORE DROP</a>
+  </div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="header-left">
+          <select id="currencySelector" class="currency-picker" aria-label="Select Currency">
+            <option value="USD">USD ($)</option>
+            <option value="IDN">IDN (Rp)</option>
+            <option value="EUR">EUR (€)</option>
+            <option value="GBP">GBP (£)</option>
+            <option value="JPY">JPY (¥)</option>
+          </select>
+
+          <button class="header-icon-btn" aria-label="Search Collection" onclick="window.location.href='collections.html'">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;">Search</span>
+          </button>
+        </div>
+
+        <a href="index.html" class="brand-logo-wrap">
+          <div class="brand-emblem">VA</div>
+          <span class="brand-text">VINCULO DE AMOR</span>
+        </a>
+
+        <div class="header-right">
+          <button class="header-icon-btn" aria-label="Wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span id="wishlistBadge" class="badge-count" style="display: none;">0</span>
+          </button>
+
+          <button class="header-icon-btn cart-toggle-btn" aria-label="Shopping Bag">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="badge-count cart-count-badge">0</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="header-nav">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="see-the-product.html" class="nav-link">SEE THE PRODUCT</a>
+        <a href="collections.html" class="nav-link">COLLECTIONS</a>
+        <a href="our-story.html" class="nav-link">OUR STORY</a>
+        <a href="style-journal.html" class="nav-link active">STYLE JOURNAL</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SUBPAGE HERO -->
+  <section class="subpage-hero">
+    <div class="subpage-hero-bg">
+      <img src="images/journal_1.jpg" alt="Vinculo De Amor Style Journal" />
+    </div>
+    <div class="container">
+      <div class="subpage-hero-inner">
+        <div class="subpage-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span style="color: var(--accent-gold);">Style Journal</span>
+        </div>
+        <div class="mono-eyebrow" style="color: var(--accent-gold); margin-bottom: 0.9rem;">EDITORIAL ARCHIVES // VOL. 04</div>
+        <h1 class="serif-title subpage-title">The Style Journal</h1>
+        <p class="subpage-subtitle">
+          Notes on architectural garment drape, heavyweight cotton materiality, subterranean retail spaces, and midnight frequencies.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED ESSAY & ARTICLES -->
+  <section class="section-padding">
+    <div class="container">
+      <!-- Featured Essay -->
+      <article class="journal-feature-card">
+        <div class="journal-feature-img">
+          <img src="images/journal_1.jpg" alt="Undercover Archive Tokyo Drop" />
+        </div>
+        <div class="journal-feature-body">
+          <div class="mono-eyebrow" style="color: var(--accent-burgundy); margin-bottom: 0.8rem;">FEATURED ESSAY &bull; ARCHITECTURE / TOKYO</div>
+          <h2 class="serif-title" style="font-size: clamp(2rem, 3.2vw, 2.7rem); margin-bottom: 1rem;">UNDERCOVER ARCHIVE: THE TOKYO DROP</h2>
+          <p style="color: var(--text-dark-muted); font-size: 0.96rem; line-height: 1.75; margin-bottom: 1.8rem;">
+            A guided walk through Shibuya’s subterranean ateliers and the quiet evolution of Japanese garment draping, small-batch mineral dyeing, and architectural sleeve proportions.
+          </p>
+          <div>
+            <button class="btn-primary" style="background: var(--text-dark); color: #fff;" data-open-essay="tokyo">
+              Read Full Essay
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" style="margin-bottom: 2.5rem;">
+        <button class="filter-btn active" data-journal-filter="all">All Essays (6)</button>
+        <button class="filter-btn" data-journal-filter="architecture">Architecture &amp; Space</button>
+        <button class="filter-btn" data-journal-filter="materiality">Materiality &amp; Craft</button>
+        <button class="filter-btn" data-journal-filter="music">Soundtracks</button>
+      </div>
+
+      <!-- Journal Grid -->
+      <div class="journal-grid">
+        <article class="journal-card" data-journal-cat="architecture">
+          <div class="journal-image-wrap">
+            <img src="images/journal_1.jpg" alt="Undercover Tokyo Drop" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Architecture &bull; Tokyo</span>
+            <h3 class="journal-headline">UNDERCOVER ARCHIVE: THE TOKYO DROP</h3>
+            <p class="journal-excerpt">A guided walk through Shibuya’s subterranean ateliers and the quiet evolution of Japanese garment draping.</p>
+            <a href="#" class="journal-read-link" data-open-essay="tokyo">
+              Read Essay
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="journal-card" data-journal-cat="materiality">
+          <div class="journal-image-wrap">
+            <img src="images/journal_2.jpg" alt="The Art of Heavyweight Cotton" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Materiality &bull; Craft</span>
+            <h3 class="journal-headline">THE ART OF HEAVYWEIGHT COTTON</h3>
+            <p class="journal-excerpt">Why yarn density, ring spinning, and 320 GSM weight define true luxury drape and structural comfort over time.</p>
+            <a href="#" class="journal-read-link" data-open-essay="cotton">
+              Read Essay
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="journal-card" data-journal-cat="music">
+          <div class="journal-image-wrap">
+            <img src="images/journal_3.jpg" alt="K. - Cigarettes After Sex" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Music &bull; Frequencies</span>
+            <h3 class="journal-headline">K. &ndash; CIGARETTES AFTER SEX</h3>
+            <p class="journal-excerpt">Ambient dream-pop reverberations and whisper vocals curated for midnight metropolitan walks and quiet contemplation.</p>
+            <a href="#" class="journal-read-link" data-open-essay="music">
+              Read &amp; Listen
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="journal-card" data-journal-cat="materiality">
+          <div class="journal-image-wrap">
+            <img src="aset/18.jfif" alt="Architectural Drape in Streetwear" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Silhouette &bull; Design</span>
+            <h3 class="journal-headline">OVERSIZED PROPORTIONS: ARCHITECTURAL DRAPE</h3>
+            <p class="journal-excerpt">How dropped-shoulder pattern engineering balances wide boxy chests with clean waist framing.</p>
+            <a href="#" class="journal-read-link" data-open-essay="drape">
+              Read Essay
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="journal-card" data-journal-cat="materiality">
+          <div class="journal-image-wrap">
+            <img src="aset/6.jpeg" alt="Raw Selvedge and Garment Dyed Patina" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Textile &bull; Archive</span>
+            <h3 class="journal-headline">RAW SELVEDGE &amp; GARMENT-DYED PATINA</h3>
+            <p class="journal-excerpt">Shuttle-loomed Japanese denim and mineral-washed terry engineered to age gracefully with everyday wear.</p>
+            <a href="#" class="journal-read-link" data-open-essay="denim">
+              Read Essay
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="journal-card" data-journal-cat="architecture">
+          <div class="journal-image-wrap">
+            <img src="aset/19.jfif" alt="Shibuya Sound Lounge Sessions" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Culture &bull; Space</span>
+            <h3 class="journal-headline">SHIBUYA AFTER HOURS: SOUND LOUNGE</h3>
+            <p class="journal-excerpt">Inside our Friday evening vinyl sessions at the Shibuya flagship showroom in Jinnan.</p>
+            <a href="#" class="journal-read-link" data-open-essay="shibuya">
+              Read Essay
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUDIO VISUAL CAMPAIGN BANNER -->
+  <section id="unhurried" class="unhurried-banner-section">
+    <div class="unhurried-bg">
+      <img src="images/unhurried_banner.jpg" alt="Editorial Streetwear Campaign" loading="lazy" />
+      <div class="unhurried-bg-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="unhurried-content">
+        <div class="mono-eyebrow" style="color: var(--accent-gold); margin-bottom: 1.2rem;">CAMPAIGN &bull; AUDIO VISUAL</div>
+        <h2 class="serif-title unhurried-title">An hour, unhurried</h2>
+        <p class="unhurried-desc">
+          Immerse yourself in the official Vinculo Sound System frequency while browsing our seasonal editorial essays.
+        </p>
+        <button id="unhurriedAudioBtn" class="btn-burgundy-pill">
+          <svg id="unhurriedPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+          <span id="unhurriedBtnText">Play: K. &ndash; Cigarettes After Sex</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL ESSAY MODAL -->
+  <div id="journalModalOverlay" class="journal-modal-overlay">
+    <div class="journal-modal" role="dialog" aria-modal="true" aria-labelledby="journalModalTitle">
+      <button id="journalModalClose" class="journal-modal-close" aria-label="Close essay">&times;</button>
+      <img id="journalModalImg" src="images/journal_1.jpg" alt="Editorial Cover" class="journal-modal-hero" />
+      <div class="journal-modal-content">
+        <div id="journalModalMeta" class="mono-eyebrow" style="color: var(--accent-burgundy); margin-bottom: 0.8rem;"></div>
+        <h2 id="journalModalTitle" class="serif-title" style="font-size: 2.3rem; margin-bottom: 1.5rem;"></h2>
+        <div id="journalModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LUXURY FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <div class="brand-text">VINCULO DE AMOR</div>
+          <p class="footer-brand-desc">
+            Contemporary streetwear and ready-to-wear archive. Established to blend timeless luxury with modern urban aesthetics.
+          </p>
+        </div>
+        <div class="footer-links-col">
+          <h5 class="footer-col-title">Navigation</h5>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="index.html">Home</a></li>
+            <li class="footer-link-item"><a href="collections.html">Collections</a></li>
+            <li class="footer-link-item"><a href="our-story.html">Our Story</a></li>
+            <li class="footer-link-item"><a href="style-journal.html">Style Journal</a></li>
+            <li class="footer-link-item"><a href="contact.html">Contact &amp; Flagship</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5 class="footer-col-title">Archive</h5>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="see-the-product.html">See The Product</a></li>
+            <li class="footer-link-item"><a href="index.html#stockists">Stockists Directory</a></li>
+            <li class="footer-link-item"><a href="#unhurried">Soundtrack Session</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter-col">
+          <h5 class="footer-col-title">The Archive Circle</h5>
+          <p style="font-size: 0.88rem; color: var(--text-light-muted); line-height: 1.6; margin-bottom: 0.8rem;">
+            Subscribe to receive private invitations to seasonal drops and restocks.
+          </p>
+          <form id="newsletterForm" class="newsletter-form">
+            <div class="newsletter-input-wrap">
+              <input type="email" class="newsletter-input" placeholder="Enter your email" required />
+              <button type="submit" class="newsletter-submit-btn">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom-bar">
+        <div>&copy; 2026 VINCULO DE AMOR. ALL RIGHTS RESERVED.</div>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CONCIERGE, AUDIO & DRAWERS -->
+  <div id="floatingChatPill" class="floating-chat-pill" aria-label="Open Concierge Chat">
+    <span class="chat-dot"></span>
+    <span class="chat-pill-text">Concierge</span>
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  </div>
+
+  <div id="chatDrawer" class="chat-drawer">
+    <div class="chat-drawer-header">
+      <div style="display: flex; align-items: center; gap: 0.6rem;">
+        <span class="chat-dot"></span>
+        <span style="font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase;">Vinculo Concierge</span>
+      </div>
+      <button id="chatCloseBtn" style="color: #fff; font-size: 1.1rem; line-height: 1;">&times;</button>
+    </div>
+    <div id="chatBody" class="chat-drawer-body">
+      <div class="chat-bubble bot">Welcome to The Style Journal. Ask about pieces featured in our editorials or our flagship listening lounge.</div>
+    </div>
+    <div class="chat-drawer-input-row">
+      <input id="chatInput" type="text" class="chat-input" placeholder="Ask sizing, shipping, flagship..." />
+      <button id="chatSendBtn" class="chat-send-btn">Send</button>
+    </div>
+  </div>
+
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3 class="cart-title">Your Bag (<span class="cart-count-badge">0</span>)</h3>
+      <button id="cartCloseBtn" class="cart-close-btn">&times;</button>
+    </div>
+    <div style="padding: 0.8rem 1.8rem; background: #f0ece3; border-bottom: 1px solid var(--border-light);">
+      <div id="cartShippingMsg" style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dark-muted); margin-bottom: 0.4rem;">Add items for free worldwide express delivery.</div>
+      <div style="height: 4px; background: rgba(0,0,0,0.08); border-radius: 2px; overflow: hidden;">
+        <div id="cartShippingBar" style="width: 0%; height: 100%; background: var(--accent-burgundy); transition: width 0.3s ease;"></div>
+      </div>
+    </div>
+    <div id="cartItemsWrap" class="cart-items-wrap"></div>
+    <div class="cart-footer">
+      <div class="cart-subtotal-row">
+        <span>Estimated Subtotal</span>
+        <span id="cartSubtotal" data-usd-price="0">$0.00</span>
+      </div>
+      <button id="cartCheckoutBtn" class="cart-checkout-btn" style="display: flex; align-items: center; justify-content: center; gap: 0.6rem;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span>Checkout via WhatsApp</span>
+      </button>
+      <div style="text-align: center; margin-top: 0.8rem; font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dark-muted);">Direct WhatsApp Order &bull; 087864530393</div>
+    </div>
+  </aside>
+
+  <audio id="campaignAudio" src="aset/K.%20-%20Cigarettes%20After%20Sex.mp3" preload="metadata"></audio>
+  <div id="audioPlayerBar" class="audio-player-bar">
+    <div class="audio-equalizer">
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+    </div>
+    <div style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; display: flex; align-items: center; gap: 0.6rem;">
+      <span style="color: #fff; font-weight: 600;">K. &ndash; Cigarettes After Sex</span>
+      <span id="audioTimeDisplay" style="color: #a8a29a;">00:00 / 05:19</span>
+    </div>
+    <div id="audioProgressContainer" class="audio-progress-container" title="Click to seek">
+      <div id="audioProgressBar" class="audio-progress-bar"></div>
+    </div>
+    <button id="audioPlayPauseToggle" style="color: #fff; font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase;">❚❚ Pause</button>
+    <button id="audioCloseBtn" style="color: #888; font-size: 1.1rem; line-height: 1; margin-left: 0.5rem;" title="Close Player">&times;</button>
+  </div>
+
+  <div id="toastNotice" class="toast-notice">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+    <span class="toast-msg">Item added to your selection</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

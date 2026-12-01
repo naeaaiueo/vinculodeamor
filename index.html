@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VINCULO DE AMOR — Contemporary Streetwear &amp; Archive</title>
+  <meta name="description" content="Contemporary luxury streetwear and ready-to-wear archive. Designed with architectural volume, heavyweight textiles, and timeless comfort." />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif), Plus Jakarta Sans (Clean Modern Sans), Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==========================================
+       TOP ANNOUNCEMENT TICKER
+       ========================================== -->
+  <div class="top-ticker">
+    <span>COMPLIMENTARY WORLDWIDE EXPRESS SHIPPING ON ORDERS OVER $150 &bull; AUTUMN / WINTER 2026 ARCHIVE AVAILABLE</span>
+    <a href="#fresh-arrivals">EXPLORE DROP</a>
+  </div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <!-- Header Left: Currency & Search -->
+        <div class="header-left">
+          <select id="currencySelector" class="currency-picker" aria-label="Select Currency">
+            <option value="USD">USD ($)</option>
+            <option value="IDN">IDN (Rp)</option>
+            <option value="EUR">EUR (€)</option>
+            <option value="GBP">GBP (£)</option>
+            <option value="JPY">JPY (¥)</option>
+          </select>
+
+          <button class="header-icon-btn" aria-label="Search Collection" onclick="document.getElementById('fresh-arrivals').scrollIntoView({behavior: 'smooth'})">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;">Search</span>
+          </button>
+        </div>
+
+        <!-- Header Center: Logo & Brand Emblem -->
+        <a href="index.html" class="brand-logo-wrap">
+          <div class="brand-emblem">VA</div>
+          <span class="brand-text">VINCULO DE AMOR</span>
+        </a>
+
+        <!-- Header Right: Wishlist, Account, Cart -->
+        <div class="header-right">
+          <button class="header-icon-btn" aria-label="Wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span id="wishlistBadge" class="badge-count" style="display: none;">0</span>
+          </button>
+
+          <button class="header-icon-btn cart-toggle-btn" aria-label="Shopping Bag">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="badge-count cart-count-badge">0</span>
+          </button>
+
+          <button class="mobile-menu-toggle" aria-label="Toggle Mobile Menu" onclick="openCart()">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Sub-bar -->
+      <nav class="header-nav">
+        <a href="index.html" class="nav-link active">HOME</a>
+        <a href="see-the-product.html" class="nav-link">SEE THE PRODUCT</a>
+        <a href="collections.html" class="nav-link">COLLECTIONS</a>
+        <a href="our-story.html" class="nav-link">OUR STORY</a>
+        <a href="style-journal.html" class="nav-link">STYLE JOURNAL</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       SECTION 1: HERO - "Define Your Comfort"
+       ========================================== -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Hero Text -->
+        <div class="hero-content">
+          <div class="mono-eyebrow hero-eyebrow">AUTUMN / WINTER 2026 ARCHIVE</div>
+          <h1 class="serif-title hero-title">Define Your<br />Comfort</h1>
+          <p class="hero-description">
+            Our collections are thoughtfully curated to inspire effortless confidence. Each piece harmonizes contemporary street silhouettes with ultra-comfortable, heavyweight textiles crafted for long-lasting wear.
+          </p>
+          <div class="hero-actions">
+            <a href="#fresh-arrivals" class="btn-primary">
+              Discover Collection
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#spotlight" class="btn-secondary">View Lookbook</a>
+          </div>
+        </div>
+
+        <!-- Hero Visual with Flagship Floating Badge -->
+        <div class="hero-image-wrap">
+          <div class="hero-image-card">
+            <img src="aset/foto.png" alt="Vinculo De Amor Shibuya Store Interior" loading="eager" onerror="this.onerror=null; this.src='aset/toko.jpeg';" />
+          </div>
+          <div class="hero-floating-badge">
+            <div class="badge-flag">Flagship Archive</div>
+            <div class="badge-location">New York District</div>
+            <div class="badge-hours">Daily 11:00 AM &ndash; 20:00 PM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 2: FRESH ARRIVALS
+       ========================================== -->
+  <section id="fresh-arrivals" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <div class="mono-eyebrow" style="color: var(--accent-burgundy);">NEW CAPSULE</div>
+        <h2 class="serif-title section-title">Fresh Arrivals</h2>
+        <p class="section-subtitle">
+          Our latest curations are crafted with premium materials and oversized cuts designed for effortless everyday comfort.
+        </p>
+
+        <!-- Category Filters -->
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">All Items (23)</button>
+          <button class="filter-btn" data-filter="tees">Tees &amp; Jerseys (9)</button>
+          <button class="filter-btn" data-filter="hoodies">Hoodies &amp; Knits (2)</button>
+          <button class="filter-btn" data-filter="outerwear">Outerwear (2)</button>
+          <button class="filter-btn" data-filter="bottoms">Bottoms (5)</button>
+          <button class="filter-btn" data-filter="accessories">Accessories &amp; Footwear (5)</button>
+        </div>
+      </div>
+
+      <!-- 23-Product Grid from aset/1 to aset/23 -->
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="hoodies">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">New In</span>
+            <button class="product-wishlist-btn" data-id="fresh-1" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/1.jfif" alt="Olive Waffle Knit &amp; Bunny Beanie" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-1" data-title="Olive Waffle Knit &amp; Bunny Beanie" data-price="115" data-img="aset/1.jfif" data-color="Moss Olive" data-size="M">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Knits &bull; Heavy Thermal Waffle</span>
+            <h3 class="product-title">Olive Waffle Knit &amp; Bunny Beanie</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="115">$115.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #6b6b3d;"></span>
+                <span class="color-dot" style="background: #c5a880;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Signature</span>
+            <button class="product-wishlist-btn" data-id="fresh-2" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/2.jpeg" alt="Striped Resort Pinstripe Shirt" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-2" data-title="Striped Resort Pinstripe Shirt" data-price="95" data-img="aset/2.jpeg" data-color="Crimson Stripe" data-size="L">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Tops &bull; Vintage Rayon</span>
+            <h3 class="product-title">Striped Resort Pinstripe Shirt</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="95">$95.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #b83b3b;"></span>
+                <span class="color-dot" style="background: #f4eedb;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="bottoms">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Restock</span>
+            <button class="product-wishlist-btn" data-id="fresh-3" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/3.jpeg" alt="Washed Denim Baggy Jorts" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-3" data-title="Washed Denim Baggy Jorts" data-price="110" data-img="aset/3.jpeg" data-color="Faded Grey" data-size="32">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Bottoms &bull; 14oz Rigid Denim</span>
+            <h3 class="product-title">Washed Denim Baggy Jorts</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="110">$110.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #535e68;"></span>
+                <span class="color-dot" style="background: #c84545;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="outerwear">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Core Piece</span>
+            <button class="product-wishlist-btn" data-id="fresh-4" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/4.jfif" alt="Champs Burgundy Leather Racing Jacket" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-4" data-title="Champs Burgundy Leather Racing Jacket" data-price="210" data-img="aset/4.jfif" data-color="Crimson Oxblood" data-size="L">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Outerwear &bull; Moto Leather</span>
+            <h3 class="product-title">Champs Burgundy Leather Racing Jacket</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="210">$210.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #731b2c;"></span>
+                <span class="color-dot" style="background: #f5e6c8;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Limited Drop</span>
+            <button class="product-wishlist-btn" data-id="fresh-5" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/5.jpeg" alt="Club Stripe Vintage Soccer Jersey" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-5" data-title="Club Stripe Vintage Soccer Jersey" data-price="115" data-img="aset/5.jpeg" data-color="Rossoneri Stripe" data-size="M">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Tops &bull; Poly Mesh Weave</span>
+            <h3 class="product-title">Club Stripe Vintage Soccer Jersey</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="115">$115.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #981b28;"></span>
+                <span class="color-dot" style="background: #1b1b1b;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="outerwear">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Atelier</span>
+            <button class="product-wishlist-btn" data-id="fresh-6" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/6.jpeg" alt="Contrast Stitch Denim Utility Jacket" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-6" data-title="Contrast Stitch Denim Utility Jacket" data-price="185" data-img="aset/6.jpeg" data-color="Raw Dark Indigo" data-size="L">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Outerwear &bull; Japanese Raw Denim</span>
+            <h3 class="product-title">Contrast Stitch Denim Utility Jacket</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="185">$185.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #1c2024;"></span>
+                <span class="color-dot" style="background: #dcdcdc;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-category="bottoms">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Drop 01</span>
+            <button class="product-wishlist-btn" data-id="fresh-7" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/7.jpeg" alt="Raw Selvedge Wide-Leg Denim" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-7" data-title="Raw Selvedge Wide-Leg Denim" data-price="145" data-img="aset/7.jpeg" data-color="Deep Indigo" data-size="30">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Bottoms &bull; 15oz Selvedge Denim</span>
+            <h3 class="product-title">Raw Selvedge Wide-Leg Denim</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="145">$145.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #273248;"></span>
+                <span class="color-dot" style="background: #a92b34;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Trending</span>
+            <button class="product-wishlist-btn" data-id="fresh-8" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/8.jpeg" alt="Heavyweight Mesh Team Jersey" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-8" data-title="Heavyweight Mesh Team Jersey" data-price="90" data-img="aset/8.jpeg" data-color="Heather Charcoal" data-size="XL">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Tops &bull; Breathable Heavy Mesh</span>
+            <h3 class="product-title">Heavyweight Mesh Team Jersey</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="90">$90.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #515257;"></span>
+                <span class="color-dot" style="background: #d49b4b;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="product-card" data-category="bottoms">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Must Have</span>
+            <button class="product-wishlist-btn" data-id="fresh-9" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/9.jpeg" alt="Vegan Leather Slouch Cargo Pants" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-9" data-title="Vegan Leather Slouch Cargo Pants" data-price="155" data-img="aset/9.jpeg" data-color="Pitch Onyx" data-size="M">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Bottoms &bull; Eco Leather Slouch</span>
+            <h3 class="product-title">Vegan Leather Slouch Cargo Pants</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="155">$155.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #151515;"></span>
+                <span class="color-dot" style="background: #c52233;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 10 -->
+        <div class="product-card" data-category="accessories">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Tokyo Drop</span>
+            <button class="product-wishlist-btn" data-id="fresh-10" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/10.jfif" alt="Crimson Translucent Acetate Shades" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-10" data-title="Crimson Translucent Acetate Shades" data-price="125" data-img="aset/10.jfif" data-color="Ruby Translucent" data-size="OS">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Eyewear &bull; Japanese Acetate</span>
+            <h3 class="product-title">Crimson Translucent Acetate Shades</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="125">$125.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #9e1b24;"></span>
+                <span class="color-dot" style="background: #181818;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 11 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Essential</span>
+            <button class="product-wishlist-btn" data-id="fresh-11" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/11.jpeg" alt="Fitted Ribbed Minimalist Crop Tee" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-11" data-title="Fitted Ribbed Minimalist Crop Tee" data-price="65" data-img="aset/11.jpeg" data-color="Midnight Onyx" data-size="S">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">T-Shirt &bull; 260 GSM Stretch Rib</span>
+            <h3 class="product-title">Fitted Ribbed Minimalist Crop Tee</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="65">$65.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #191919;"></span>
+                <span class="color-dot" style="background: #9e2a2b;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 12 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Best Seller</span>
+            <button class="product-wishlist-btn" data-id="fresh-12" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/12.jfif" alt="Embroidered Cross Cap &amp; Striped Shirt" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-12" data-title="Embroidered Cross Cap &amp; Striped Shirt" data-price="98" data-img="aset/12.jfif" data-color="Cream Stripe / Onyx" data-size="M">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Tops &bull; Poplin Pinstripe</span>
+            <h3 class="product-title">Embroidered Cross Cap &amp; Striped Shirt</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="98">$98.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #f5efe6;"></span>
+                <span class="color-dot" style="background: #181818;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 13 -->
+        <div class="product-card" data-category="hoodies">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Heavyweight</span>
+            <button class="product-wishlist-btn" data-id="fresh-13" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/13.jpeg" alt="Heavy French Terry Pullover Hoodie" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-13" data-title="Heavy French Terry Pullover Hoodie" data-price="140" data-img="aset/13.jpeg" data-color="Obsidian" data-size="XL">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Hoodie &bull; 480 GSM Heavy Fleece</span>
+            <h3 class="product-title">Heavy French Terry Pullover Hoodie</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="140">$140.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #121212;"></span>
+                <span class="color-dot" style="background: #a51d2d;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 14 -->
+        <div class="product-card" data-category="bottoms">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Archive</span>
+            <button class="product-wishlist-btn" data-id="fresh-14" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/14.jpeg" alt="Drawcord Parachute Cargo Trousers" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-14" data-title="Drawcord Parachute Cargo Trousers" data-price="150" data-img="aset/14.jpeg" data-color="Washed Charcoal" data-size="L">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Bottoms &bull; Cordura Ripstop</span>
+            <h3 class="product-title">Drawcord Parachute Cargo Trousers</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="150">$150.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #3a3d40;"></span>
+                <span class="color-dot" style="background: #d7d1c5;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 15 -->
+        <div class="product-card" data-category="bottoms">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Limited</span>
+            <button class="product-wishlist-btn" data-id="fresh-15" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/15.jfif" alt="Vintage Washed Wide Denim &amp; Scarf" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-15" data-title="Vintage Washed Wide Denim &amp; Scarf" data-price="148" data-img="aset/15.jfif" data-color="Distressed Indigo" data-size="M">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Bottoms &bull; Mud-Wash Wide Denim</span>
+            <h3 class="product-title">Vintage Washed Wide Denim &amp; Scarf</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="148">$148.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #3d4652;"></span>
+                <span class="color-dot" style="background: #9c7248;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 16 -->
+        <div class="product-card" data-category="accessories">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Atelier Bag</span>
+            <button class="product-wishlist-btn" data-id="fresh-16" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/16.jfif" alt="Crystal Embellished Crescent Mini Bag" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-16" data-title="Crystal Embellished Crescent Mini Bag" data-price="160" data-img="aset/16.jfif" data-color="Obsidian Crystal" data-size="OS">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Accessories &bull; Rhinestone Hobo Bag</span>
+            <h3 class="product-title">Crystal Embellished Crescent Mini Bag</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="160">$160.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #1c1c1c;"></span>
+                <span class="color-dot" style="background: #d4d4d8;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 17 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">New Drop</span>
+            <button class="product-wishlist-btn" data-id="fresh-17" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/17.jfif" alt="Charcoal Mesh #5 Jersey &amp; Fawn Cap" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-17" data-title="Charcoal Mesh #5 Jersey &amp; Fawn Cap" data-price="92" data-img="aset/17.jfif" data-color="Slate Mesh / Fawn" data-size="XL">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Jersey &bull; Open-Hole Mesh</span>
+            <h3 class="product-title">Charcoal Mesh #5 Jersey &amp; Fawn Cap</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="92">$92.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #4b4e53;"></span>
+                <span class="color-dot" style="background: #a36c33;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 18 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Classic</span>
+            <button class="product-wishlist-btn" data-id="fresh-18" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/18.jfif" alt="Emerald &amp; Gold Oversized Grid Jersey" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-18" data-title="Emerald &amp; Gold Oversized Grid Jersey" data-price="118" data-img="aset/18.jfif" data-color="Forest / Varsity Gold" data-size="L">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Jersey &bull; Varsity Athletic Weave</span>
+            <h3 class="product-title">Emerald &amp; Gold Oversized Grid Jersey</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="118">$118.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #14532d;"></span>
+                <span class="color-dot" style="background: #eab308;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 19 -->
+        <div class="product-card" data-category="accessories">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Racing Drop</span>
+            <button class="product-wishlist-btn" data-id="fresh-19" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/19.jfif" alt="Crimson Suede Speedcat Low Runner" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-19" data-title="Crimson Suede Speedcat Low Runner" data-price="135" data-img="aset/19.jfif" data-color="Crimson / Chalk" data-size="42">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Footwear &bull; Motorsport Suede</span>
+            <h3 class="product-title">Crimson Suede Speedcat Low Runner</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="135">$135.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #dc2626;"></span>
+                <span class="color-dot" style="background: #f5f5f4;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 20 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Iconic</span>
+            <button class="product-wishlist-btn" data-id="fresh-20" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/20.jfif" alt="Crimson Mesh #19 Street Jersey" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-20" data-title="Crimson Mesh #19 Street Jersey" data-price="96" data-img="aset/20.jfif" data-color="Scarlet / White" data-size="L">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Jersey &bull; Perforated Heavy Mesh</span>
+            <h3 class="product-title">Crimson Mesh #19 Street Jersey</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="96">$96.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #b91c1c;"></span>
+                <span class="color-dot" style="background: #ffffff;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 21 -->
+        <div class="product-card" data-category="accessories">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Archive Kick</span>
+            <button class="product-wishlist-btn" data-id="fresh-21" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/21.jfif" alt="Mystic Red Air Max 95 Runner" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-21" data-title="Mystic Red Air Max 95 Runner" data-price="195" data-img="aset/21.jfif" data-color="Mystic Red / Cream" data-size="42">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Footwear &bull; Layered Archive Mesh</span>
+            <h3 class="product-title">Mystic Red Air Max 95 Runner</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="195">$195.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #c2410c;"></span>
+                <span class="color-dot" style="background: #fed7aa;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 22 -->
+        <div class="product-card" data-category="tees">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">Editorial</span>
+            <button class="product-wishlist-btn" data-id="fresh-22" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/22.jfif" alt="Asymmetric Knit &amp; Rimless Shield" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-22" data-title="Asymmetric Knit &amp; Rimless Shield" data-price="115" data-img="aset/22.jfif" data-color="Pitch Black" data-size="S">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Tops &bull; Sculpted Stretch Jersey</span>
+            <h3 class="product-title">Asymmetric Knit &amp; Rimless Shield</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="115">$115.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #171717;"></span>
+                <span class="color-dot" style="background: #731b2c;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 23 -->
+        <div class="product-card" data-category="accessories">
+          <div class="product-thumb-wrap">
+            <span class="product-badge-tag">New Arrival</span>
+            <button class="product-wishlist-btn" data-id="fresh-23" aria-label="Add to Wishlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <img src="aset/23.jfif" alt="Tortoiseshell Cat-Eye Crimson Shades" loading="lazy" />
+            <button class="product-quick-add" data-add-to-cart data-id="fresh-23" data-title="Tortoiseshell Cat-Eye Crimson Shades" data-price="130" data-img="aset/23.jfif" data-color="Tortoise / Amber" data-size="OS">
+              + Quick Add
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category-label">Eyewear &bull; All Eyes On You Capsule</span>
+            <h3 class="product-title">Tortoiseshell Cat-Eye Crimson Shades</h3>
+            <div class="product-price-row">
+              <span class="product-price" data-usd-price="130">$130.00</span>
+              <div class="product-color-dots">
+                <span class="color-dot" style="background: #451a03;"></span>
+                <span class="color-dot" style="background: #991b1b;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 3: CATEGORIES
+       ========================================== -->
+  <section id="categories" class="categories-section section-padding">
+    <div class="container">
+      <div class="categories-grid">
+        <!-- Categories Left -->
+        <div class="categories-left">
+          <div class="mono-eyebrow" style="color: var(--accent-burgundy);">EXPLORE BY DISCIPLINE</div>
+          <h2 class="serif-title section-title">Categories</h2>
+          <p class="section-subtitle">
+            Refine your personal style through our signature fabrications and tailored street silhouettes built with intention.
+          </p>
+
+          <div class="category-featured-card">
+            <img id="categoryFeaturedImg" src="aset/8.jpeg" alt="Category Muse Streetwear" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Categories Right (Interactive List) -->
+        <div class="categories-right">
+          <div class="category-list">
+            <div class="category-item" data-cat-img="hoodies" onclick="document.querySelector('[data-filter=\'hoodies\']').click(); document.getElementById('fresh-arrivals').scrollIntoView({behavior: 'smooth'})">
+              <div class="category-item-left">
+                <span class="category-item-num">01</span>
+                <span class="category-item-name">Hoodies &amp; Sweatshirts</span>
+              </div>
+              <div class="category-item-arrow">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <div class="category-item" data-cat-img="tees" onclick="document.querySelector('[data-filter=\'tees\']').click(); document.getElementById('fresh-arrivals').scrollIntoView({behavior: 'smooth'})">
+              <div class="category-item-left">
+                <span class="category-item-num">02</span>
+                <span class="category-item-name">Graphic T-Shirts</span>
+              </div>
+              <div class="category-item-arrow">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <div class="category-item" data-cat-img="oversized" onclick="document.getElementById('spotlight').scrollIntoView({behavior: 'smooth'})">
+              <div class="category-item-left">
+                <span class="category-item-num">03</span>
+                <span class="category-item-name">Oversized Heavy Tees</span>
+              </div>
+              <div class="category-item-arrow">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <div class="category-item" data-cat-img="outerwear" onclick="document.querySelector('[data-filter=\'outerwear\']').click(); document.getElementById('fresh-arrivals').scrollIntoView({behavior: 'smooth'})">
+              <div class="category-item-left">
+                <span class="category-item-num">04</span>
+                <span class="category-item-name">Outerwear &amp; Jackets</span>
+              </div>
+              <div class="category-item-arrow">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <div class="category-item" data-cat-img="pants" onclick="document.querySelector('[data-filter=\'bottoms\']').click(); document.getElementById('fresh-arrivals').scrollIntoView({behavior: 'smooth'})">
+              <div class="category-item-left">
+                <span class="category-item-num">05</span>
+                <span class="category-item-name">Pants &amp; Cargo Trousers</span>
+              </div>
+              <div class="category-item-arrow">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <div class="category-item" data-cat-img="accessories" onclick="document.querySelector('[data-filter=\'accessories\']').click(); document.getElementById('fresh-arrivals').scrollIntoView({behavior: 'smooth'})">
+              <div class="category-item-left">
+                <span class="category-item-num">06</span>
+                <span class="category-item-name">Accessories &amp; Caps</span>
+              </div>
+              <div class="category-item-arrow">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 4: FEATURED PRODUCT - ICONIC LAYERED TEE
+       ========================================== -->
+  <section id="spotlight" class="featured-spotlight-section">
+    <div class="container">
+      <div class="spotlight-grid">
+        <!-- Left: Model Image -->
+        <div class="spotlight-media">
+          <img src="images/featured_tee_model.jpg" alt="Iconic Layered Streetwear Tee" loading="lazy" />
+        </div>
+
+        <!-- Right: Info, Specs, Buy -->
+        <div class="spotlight-info">
+          <div class="mono-eyebrow">SIGNATURE PIECE // 001</div>
+          <h2 class="serif-title spotlight-title">Iconic Layered Tee</h2>
+          <p class="spotlight-desc">
+            Engineered from bespoke 320 GSM combed organic cotton with a dry-hand feel and vintage garment-dyed treatment. An essential boxy silhouette engineered to drape naturally with dropped shoulders.
+          </p>
+
+          <!-- 2x2 Specs Table -->
+          <div class="spotlight-specs-grid">
+            <div class="spec-item">
+              <span class="spec-label">Fabric Base</span>
+              <span class="spec-val">100% Combed Organic Cotton</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Fabric Weight</span>
+              <span class="spec-val">320 GSM High-Density Weave</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Cut &amp; Drape</span>
+              <span class="spec-val">Boxy Dropped Shoulder</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Production</span>
+              <span class="spec-val">Tokyo Atelier Hand Finished</span>
+            </div>
+          </div>
+
+          <!-- Price & Add to Bag -->
+          <div class="spotlight-action-row">
+            <div class="spotlight-price" data-usd-price="75">$75.00</div>
+
+            <div class="size-selector-wrap">
+              <button class="size-btn" data-size="S">S</button>
+              <button class="size-btn active" data-size="M">M</button>
+              <button class="size-btn" data-size="L">L</button>
+              <button class="size-btn" data-size="XL">XL</button>
+            </div>
+
+            <button id="spotlightBuyBtn" class="spotlight-btn-buy">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 5: STOCKISTS DIRECTORY ("Final Transit")
+       ========================================== -->
+  <section id="stockists" class="stockists-section section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="mono-eyebrow" style="color: var(--accent-burgundy);">GLOBAL ARCHIVE</div>
+        <h2 class="serif-title section-title">Final Transit</h2>
+        <p class="section-subtitle">
+          Explore our verified international retail partners, archival showrooms, and flagship concept locations worldwide.
+        </p>
+      </div>
+
+      <!-- 4-Column Directory -->
+      <div class="stockists-grid">
+        <!-- North America -->
+        <div class="stockist-col">
+          <div class="stockist-col-title">
+            <span>North America</span>
+            <span>05 Loc.</span>
+          </div>
+          <div class="stockist-city-list">
+            <div class="stockist-city-item">
+              <span>New York</span>
+              <span class="stockist-city-sub">SoHo Concept</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Los Angeles</span>
+              <span class="stockist-city-sub">Arts District</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Toronto</span>
+              <span class="stockist-city-sub">Yorkville Gallery</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Vancouver</span>
+              <span class="stockist-city-sub">Gastown Archive</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Chicago</span>
+              <span class="stockist-city-sub">West Loop</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Europe -->
+        <div class="stockist-col">
+          <div class="stockist-col-title">
+            <span>Europe</span>
+            <span>06 Loc.</span>
+          </div>
+          <div class="stockist-city-list">
+            <div class="stockist-city-item">
+              <span>London</span>
+              <span class="stockist-city-sub">Mayfair Atelier</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Paris</span>
+              <span class="stockist-city-sub">Le Marais Room</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Berlin</span>
+              <span class="stockist-city-sub">Mitte Concrete</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Amsterdam</span>
+              <span class="stockist-city-sub">Jordaan Space</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Milan</span>
+              <span class="stockist-city-sub">Brera Quarter</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Copenhagen</span>
+              <span class="stockist-city-sub">Indre By</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Asia Pacific -->
+        <div class="stockist-col">
+          <div class="stockist-col-title">
+            <span>Asia Pacific</span>
+            <span>06 Loc.</span>
+          </div>
+          <div class="stockist-city-list">
+            <div class="stockist-city-item" style="color: var(--accent-burgundy); font-weight: 600;">
+              <span>Tokyo (Flagship)</span>
+              <span class="stockist-city-sub">Shibuya-ku</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Seoul</span>
+              <span class="stockist-city-sub">Hannam-dong</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Taipei</span>
+              <span class="stockist-city-sub">Da'an District</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Singapore</span>
+              <span class="stockist-city-sub">Orchard Archive</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Sydney</span>
+              <span class="stockist-city-sub">Paddington Lane</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Hong Kong</span>
+              <span class="stockist-city-sub">Sheung Wan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rest of World -->
+        <div class="stockist-col">
+          <div class="stockist-col-title">
+            <span>Rest of World</span>
+            <span>05 Loc.</span>
+          </div>
+          <div class="stockist-city-list">
+            <div class="stockist-city-item">
+              <span>Dubai</span>
+              <span class="stockist-city-sub">Design District</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>São Paulo</span>
+              <span class="stockist-city-sub">Jardins Room</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Melbourne</span>
+              <span class="stockist-city-sub">Fitzroy Store</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Bangkok</span>
+              <span class="stockist-city-sub">Thong Lo</span>
+            </div>
+            <div class="stockist-city-item">
+              <span>Mexico City</span>
+              <span class="stockist-city-sub">Roma Norte</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="stockist-footer-note">
+        * In-store capsule allocations and seasonal archives may vary by stockist. Please contact verified boutiques directly prior to arrival.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 6: THE BRANDS / COLLABORATIONS
+       ========================================== -->
+  <section id="brands" class="brands-section">
+    <div class="container">
+      <div class="brands-layout">
+        <div class="brands-left">
+          <div class="mono-eyebrow" style="color: var(--accent-burgundy);">CURATED NETWORK</div>
+          <h2 class="serif-title section-title">The Brands</h2>
+          <p>
+            We collaborate with independent designers and progressive labels worldwide to bring you exclusive collections engineered for permanence.
+          </p>
+        </div>
+
+        <div class="brands-grid-roster">
+          <div class="brand-roster-item">
+            <span>Archive Edition</span>
+            <span class="origin">Tokyo, JP</span>
+          </div>
+          <div class="brand-roster-item">
+            <span>Cipher Wear</span>
+            <span class="origin">Berlin, DE</span>
+          </div>
+          <div class="brand-roster-item">
+            <span>Studio Void</span>
+            <span class="origin">London, UK</span>
+          </div>
+          <div class="brand-roster-item">
+            <span>Nostalgia Division</span>
+            <span class="origin">Seoul, KR</span>
+          </div>
+          <div class="brand-roster-item">
+            <span>Undercover Protocol</span>
+            <span class="origin">Kyoto, JP</span>
+          </div>
+          <div class="brand-roster-item">
+            <span>Standard Issue</span>
+            <span class="origin">New York, US</span>
+          </div>
+          <div class="brand-roster-item">
+            <span>Null Object</span>
+            <span class="origin">Paris, FR</span>
+          </div>
+          <div class="brand-roster-item">
+            <span>Subconscious</span>
+            <span class="origin">Stockholm, SE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 7: MID-PAGE EDITORIAL BANNER ("An hour, unhurried")
+       ========================================== -->
+  <section id="unhurried" class="unhurried-banner-section">
+    <div class="unhurried-bg">
+      <img src="images/unhurried_banner.jpg" alt="Editorial Streetwear Campaign" loading="lazy" />
+      <div class="unhurried-bg-overlay"></div>
+    </div>
+
+    <div class="container">
+      <div class="unhurried-content">
+        <div class="mono-eyebrow" style="color: var(--accent-gold); margin-bottom: 1.2rem;">CAMPAIGN &bull; AUDIO VISUAL</div>
+        <h2 class="serif-title unhurried-title">An hour, unhurried</h2>
+        <p class="unhurried-desc">
+          Drop deadlines or simply immerse in our curated audio-visual capsule collection. Experience streetwear crafted with timeless permanence and quiet confidence.
+        </p>
+
+        <button id="unhurriedAudioBtn" class="btn-burgundy-pill">
+          <svg id="unhurriedPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+          <span id="unhurriedBtnText">Play: K. &ndash; Cigarettes After Sex</span>
+        </button>
+      </div>
+
+      <!-- 3 Indicators -->
+      <div class="unhurried-indicators">
+        <div class="unhurried-stat-item">
+          <div class="stat-label">Soundtrack</div>
+          <div class="stat-val">K. &bull; Cigarettes After Sex</div>
+        </div>
+        <div class="unhurried-stat-item">
+          <div class="stat-label">Duration</div>
+          <div class="stat-val">05:19 &bull; Ambient Dream Pop</div>
+        </div>
+        <div class="unhurried-stat-item">
+          <div class="stat-label">Audio Archive</div>
+          <div class="stat-val">Vinculo Sound System</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 8: MOST REQUESTED
+       ========================================== -->
+  <section id="most-requested" class="most-requested-section">
+    <div class="container">
+      <div class="most-requested-grid">
+        <div class="most-requested-left">
+          <div class="mono-eyebrow" style="color: var(--accent-burgundy);">COMMUNITY STAPLES</div>
+          <h2 class="serif-title section-title">Most<br />requested</h2>
+          <p>
+            The enduring staples our community returns to repeatedly. Low batch sizes, high attention to detail, cut for relaxed longevity.
+          </p>
+          <a href="#fresh-arrivals" class="btn-primary" style="background: var(--text-dark); color: #fff;">
+            Shop All Staples
+          </a>
+        </div>
+
+        <div class="ranked-product-list">
+          <!-- Item 1 -->
+          <div class="ranked-product-item" data-add-to-cart data-id="rank-1" data-title="Heavy French Terry Pullover Hoodie" data-price="140" data-img="aset/13.jpeg" data-color="Obsidian" data-size="XL">
+            <div class="rank-num">1</div>
+            <div class="ranked-thumb">
+              <img src="aset/13.jpeg" alt="Heavy French Terry Pullover Hoodie" loading="lazy" />
+            </div>
+            <div class="ranked-details">
+              <span class="ranked-tag">Hoodie &bull; 480 GSM Heavy Fleece</span>
+              <h4 class="ranked-title">Heavy French Terry Pullover Hoodie</h4>
+            </div>
+            <div class="ranked-price" data-usd-price="140">$140.00</div>
+            <button class="ranked-add-btn" aria-label="Add to Bag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="ranked-product-item" data-add-to-cart data-id="rank-2" data-title="Drawcord Parachute Cargo Trousers" data-price="150" data-img="aset/14.jpeg" data-color="Washed Charcoal" data-size="32">
+            <div class="rank-num">2</div>
+            <div class="ranked-thumb">
+              <img src="aset/14.jpeg" alt="Drawcord Parachute Cargo Trousers" loading="lazy" />
+            </div>
+            <div class="ranked-details">
+              <span class="ranked-tag">Bottoms &bull; Cordura Ripstop</span>
+              <h4 class="ranked-title">Drawcord Parachute Cargo Trousers</h4>
+            </div>
+            <div class="ranked-price" data-usd-price="150">$150.00</div>
+            <button class="ranked-add-btn" aria-label="Add to Bag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="ranked-product-item" data-add-to-cart data-id="rank-3" data-title="Layered Dual-Sleeve Boxy Tee" data-price="85" data-img="images/most_requested_3.jpg" data-color="Tokyo Onyx" data-size="L">
+            <div class="rank-num">3</div>
+            <div class="ranked-thumb">
+              <img src="images/most_requested_3.jpg" alt="Layered Dual-Sleeve Boxy Tee" loading="lazy" />
+            </div>
+            <div class="ranked-details">
+              <span class="ranked-tag">Tee &bull; 320 GSM Heavy Cotton</span>
+              <h4 class="ranked-title">Layered Dual-Sleeve Boxy Tee</h4>
+            </div>
+            <div class="ranked-price" data-usd-price="85">$85.00</div>
+            <button class="ranked-add-btn" aria-label="Add to Bag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="ranked-product-item" data-add-to-cart data-id="rank-4" data-title="Contrast Stitch Denim Utility Jacket" data-price="185" data-img="aset/6.jpeg" data-color="Raw Dark Indigo" data-size="L">
+            <div class="rank-num">4</div>
+            <div class="ranked-thumb">
+              <img src="aset/6.jpeg" alt="Contrast Stitch Denim Utility Jacket" loading="lazy" />
+            </div>
+            <div class="ranked-details">
+              <span class="ranked-tag">Outerwear &bull; Japanese Raw Denim</span>
+              <h4 class="ranked-title">Contrast Stitch Denim Utility Jacket</h4>
+            </div>
+            <div class="ranked-price" data-usd-price="185">$185.00</div>
+            <button class="ranked-add-btn" aria-label="Add to Bag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 9: THE JOURNAL
+       ========================================== -->
+  <section id="journal" class="journal-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="mono-eyebrow" style="color: var(--accent-burgundy);">EDITORIAL ARCHIVES</div>
+        <h2 class="serif-title section-title">The Journal</h2>
+        <p class="section-subtitle">
+          Stories on culture, craft, and the creative community navigating progressive street aesthetics.
+        </p>
+      </div>
+
+      <div class="journal-grid">
+        <!-- Article 1 -->
+        <article class="journal-card">
+          <div class="journal-image-wrap">
+            <img src="images/journal_1.jpg" alt="Undercover Tokyo Drop" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Architecture &bull; Tokyo</span>
+            <h3 class="journal-headline">UNDERCOVER ARCHIVE: THE TOKYO DROP</h3>
+            <p class="journal-excerpt">
+              A guided walk through Shibuya’s subterranean ateliers and the quiet evolution of Japanese garment draping.
+            </p>
+            <a href="#unhurried" class="journal-read-link">
+              Read Essay
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="journal-card">
+          <div class="journal-image-wrap">
+            <img src="images/journal_2.jpg" alt="The Art of Heavyweight Cotton" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Materiality &bull; Craft</span>
+            <h3 class="journal-headline">THE ART OF HEAVYWEIGHT COTTON</h3>
+            <p class="journal-excerpt">
+              Why yarn density, ring spinning, and 320 GSM weight define true luxury drape and structural comfort over time.
+            </p>
+            <a href="#spotlight" class="journal-read-link">
+              Read Essay
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="journal-card">
+          <div class="journal-image-wrap">
+            <img src="images/journal_3.jpg" alt="Soundtracks Volume 04" loading="lazy" />
+          </div>
+          <div class="journal-body">
+            <span class="journal-meta">Music &bull; Frequencies</span>
+            <h3 class="journal-headline">K. &ndash; CIGARETTES AFTER SEX</h3>
+            <p class="journal-excerpt">
+              Ambient dream-pop reverberations and whisper vocals curated for midnight metropolitan walks and quiet contemplation.
+            </p>
+            <a href="#unhurried" class="journal-read-link" onclick="document.getElementById('unhurriedAudioBtn').click()">
+              Play Track
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 10: THE FLAGSHIP STORE
+       ========================================== -->
+  <section id="flagship" class="flagship-section">
+    <div class="container">
+      <div class="flagship-grid">
+        <div class="flagship-media">
+          <img src="images/flagship_store.jpg" alt="Vinculo De Amor Shibuya Flagship Exterior" loading="lazy" />
+        </div>
+
+        <div class="flagship-details">
+          <div class="mono-eyebrow">PHYSICAL SPACE</div>
+          <h2 class="serif-title flagship-title">The Flagship</h2>
+          <div class="flagship-subtitle">TOKYO / SHIBUYA DISTRICT</div>
+          <p class="flagship-desc">
+            An intimate experiential showroom featuring our full seasonal capsule, rare vintage archives, and dedicated sound lounge.
+          </p>
+
+          <div id="storeStatusBadge" class="flagship-status-pill">
+            <span class="status-dot"></span>
+            <span>OPEN NOW &bull; Closes 20:00 JST</span>
+          </div>
+
+          <!-- Schedule Table -->
+          <div class="hours-table">
+            <div class="hours-row">
+              <span class="hours-day">Monday &ndash; Thursday</span>
+              <span class="hours-time">12:00 &ndash; 20:00</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Friday</span>
+              <span class="hours-time">12:00 &ndash; 21:00</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Saturday</span>
+              <span class="hours-time">11:00 &ndash; 21:00</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Sunday</span>
+              <span class="hours-time">11:00 &ndash; 19:00</span>
+            </div>
+          </div>
+
+          <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn-burgundy-pill">
+            Get Directions
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 11: VALUE PILLARS (01 - 04)
+       ========================================== -->
+  <section class="pillars-section">
+    <div class="container">
+      <div class="pillars-grid">
+        <div class="pillar-item">
+          <span class="pillar-num">01</span>
+          <h4 class="pillar-title">Guaranteed Quality</h4>
+          <p class="pillar-desc">
+            Heavyweight combed organic cottons and precision micro-stitching on every hem.
+          </p>
+        </div>
+
+        <div class="pillar-item">
+          <span class="pillar-num">02</span>
+          <h4 class="pillar-title">Worldwide Shipping</h4>
+          <p class="pillar-desc">
+            Complimentary express tracked courier service on orders over $150 to 80+ countries.
+          </p>
+        </div>
+
+        <div class="pillar-item">
+          <span class="pillar-num">03</span>
+          <h4 class="pillar-title">30-Day Returns</h4>
+          <p class="pillar-desc">
+            Effortless exchanges and full store credits for unworn garments with original archival tags.
+          </p>
+        </div>
+
+        <div class="pillar-item">
+          <span class="pillar-num">04</span>
+          <h4 class="pillar-title">Private Concierge</h4>
+          <p class="pillar-desc">
+            Personalized sizing advice, styling assistance, and order inquiries available 6 days a week.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 12: LUXURY FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand-col">
+          <div class="brand-text">VINCULO DE AMOR</div>
+          <p class="footer-brand-desc">
+            Contemporary streetwear and ready-to-wear archive. Established to blend timeless luxury with modern urban aesthetics.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="social-icon-btn" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Spotify">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 11.5c4-1 8 0 8 0"></path><path d="M7 14c5-1 10 0 10 0"></path><path d="M9 9c3.5-1 7-0.5 7-0.5"></path></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="X Twitter">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links: Shop -->
+        <div class="footer-links-col">
+          <h5 class="footer-col-title">Collection</h5>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="#fresh-arrivals">New Arrivals</a></li>
+            <li class="footer-link-item"><a href="#categories">Hoodies &amp; Sweats</a></li>
+            <li class="footer-link-item"><a href="#categories">Graphic T-Shirts</a></li>
+            <li class="footer-link-item"><a href="#categories">Outerwear &amp; Parkas</a></li>
+            <li class="footer-link-item"><a href="#spotlight">Signature Piece</a></li>
+            <li class="footer-link-item"><a href="#most-requested">Most Requested</a></li>
+          </ul>
+        </div>
+
+        <!-- Links: Information -->
+        <div class="footer-links-col">
+          <h5 class="footer-col-title">Archive</h5>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="#stockists">Stockists Directory</a></li>
+            <li class="footer-link-item"><a href="#brands">The Brands</a></li>
+            <li class="footer-link-item"><a href="#journal">The Journal</a></li>
+            <li class="footer-link-item"><a href="#flagship">The Tokyo Flagship</a></li>
+            <li class="footer-link-item"><a href="#unhurried">Soundtrack Session</a></li>
+            <li class="footer-link-item"><a href="#" onclick="alert('Shipping: Worldwide express via DHL/FedEx. 3-5 business days.')">Shipping &amp; Duties</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-newsletter-col">
+          <h5 class="footer-col-title">The Archive Circle</h5>
+          <p style="font-size: 0.88rem; color: var(--text-light-muted); line-height: 1.6; margin-bottom: 0.8rem;">
+            Subscribe to receive private invitations to seasonal drops, secret restocks, and flagship lounge sound sessions.
+          </p>
+          <form id="newsletterForm" class="newsletter-form">
+            <div class="newsletter-input-wrap">
+              <input type="email" class="newsletter-input" placeholder="Enter your email" required />
+              <button type="submit" class="newsletter-submit-btn">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div>&copy; 2026 VINCULO DE AMOR. ALL RIGHTS RESERVED.</div>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FLOATING CONCIERGE CHAT PILL
+       ========================================== -->
+  <div id="floatingChatPill" class="floating-chat-pill" aria-label="Open Concierge Chat">
+    <span class="chat-dot"></span>
+    <span class="chat-pill-text">Concierge</span>
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  </div>
+
+  <!-- Concierge Chat Window -->
+  <div id="chatDrawer" class="chat-drawer">
+    <div class="chat-drawer-header">
+      <div style="display: flex; align-items: center; gap: 0.6rem;">
+        <span class="chat-dot"></span>
+        <span style="font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase;">Vinculo Concierge</span>
+      </div>
+      <button id="chatCloseBtn" style="color: #fff; font-size: 1.1rem; line-height: 1;">&times;</button>
+    </div>
+    <div id="chatBody" class="chat-drawer-body">
+      <div class="chat-bubble bot">
+        Welcome to VINCULO DE AMOR. How may I assist your curation today? You may ask about sizing, garment weights, the Tokyo flagship, or international shipping.
+      </div>
+    </div>
+    <div class="chat-drawer-input-row">
+      <input id="chatInput" type="text" class="chat-input" placeholder="Ask sizing, shipping, flagship..." />
+      <button id="chatSendBtn" class="chat-send-btn">Send</button>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       SLIDE-OUT SHOPPING CART DRAWER
+       ========================================== -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3 class="cart-title">Your Bag (<span class="cart-count-badge">0</span>)</h3>
+      <button id="cartCloseBtn" class="cart-close-btn">&times;</button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div style="padding: 0.8rem 1.8rem; background: #f0ece3; border-bottom: 1px solid var(--border-light);">
+      <div id="cartShippingMsg" style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dark-muted); margin-bottom: 0.4rem;">
+        Add items for free worldwide express delivery.
+      </div>
+      <div style="height: 4px; background: rgba(0,0,0,0.08); border-radius: 2px; overflow: hidden;">
+        <div id="cartShippingBar" style="width: 100%; height: 100%; background: var(--accent-burgundy); transition: width 0.3s ease;"></div>
+      </div>
+    </div>
+
+    <div id="cartItemsWrap" class="cart-items-wrap">
+      <!-- Injected via JavaScript -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-subtotal-row">
+        <span>Estimated Subtotal</span>
+        <span id="cartSubtotal" data-usd-price="0">$0.00</span>
+      </div>
+      <button id="cartCheckoutBtn" class="cart-checkout-btn" style="display: flex; align-items: center; justify-content: center; gap: 0.6rem;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+        <span>Checkout via WhatsApp</span>
+      </button>
+      <div style="text-align: center; margin-top: 0.8rem; font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dark-muted);">
+        Direct WhatsApp Order &bull; 087864530393
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       AUDIO EQUALIZER MINI BAR & MP3 SOURCE
+       ========================================== -->
+  <audio id="campaignAudio" src="aset/K.%20-%20Cigarettes%20After%20Sex.mp3" preload="metadata"></audio>
+  <div id="audioPlayerBar" class="audio-player-bar">
+    <div class="audio-equalizer">
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+    </div>
+    <div style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; display: flex; align-items: center; gap: 0.6rem;">
+      <span style="color: #fff; font-weight: 600;">K. &ndash; Cigarettes After Sex</span>
+      <span id="audioTimeDisplay" style="color: #a8a29a;">00:00 / 05:19</span>
+    </div>
+    <div id="audioProgressContainer" class="audio-progress-container" title="Click to seek">
+      <div id="audioProgressBar" class="audio-progress-bar"></div>
+    </div>
+    <button id="audioPlayPauseToggle" style="color: #fff; font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase;">
+      ❚❚ Pause
+    </button>
+    <button id="audioCloseBtn" style="color: #888; font-size: 1.1rem; line-height: 1; margin-left: 0.5rem;" title="Close Player">&times;</button>
+  </div>
+
+  <!-- ==========================================
+       TOAST NOTIFICATION CONTAINER
+       ========================================== -->
+  <div id="toastNotice" class="toast-notice">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+    <span class="toast-msg">Item added to your selection</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
