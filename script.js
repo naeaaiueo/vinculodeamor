@@ -261,6 +261,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Spotlight gallery thumbnail switcher
+  const spotlightMainImg = document.getElementById('spotlightMainImg');
+  const spotlightThumbBtns = document.querySelectorAll('.spotlight-thumb-btn');
+  spotlightThumbBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const nextSrc = btn.getAttribute('data-spotlight-src');
+      if (spotlightMainImg && nextSrc) {
+        spotlightMainImg.src = nextSrc;
+      }
+      spotlightThumbBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
   // Spotlight product size selector
   let spotlightSelectedSize = 'M';
   const sizeBtns = document.querySelectorAll('.size-btn');
@@ -279,7 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
         id: 'spotlight-tee-001',
         title: 'Iconic Layered Tee',
         priceUSD: 75,
-        img: 'images/featured_tee_model.jpg',
+        img: spotlightMainImg ? spotlightMainImg.getAttribute('src') : 'aset/flyup.jfif',
         color: 'Tokyo Onyx',
         size: spotlightSelectedSize
       });
@@ -448,7 +462,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const categoryImages = {
     hoodies: 'aset/13.jpeg',
     tees: 'aset/2.jpeg',
-    oversized: 'images/featured_tee_model.jpg',
+    oversized: 'aset/flyup.jfif',
     outerwear: 'aset/4.jfif',
     pants: 'aset/14.jpeg',
     accessories: 'aset/23.jfif'
