@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual Book — Panduan Penggunaan Website VINCULO DE AMOR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #120e0d;
+      --bg-dark-alt: #1e1715;
+      --bg-cream: #f6f3ec;
+      --bg-soft: #ebe5d8;
+      --bg-callout: #f4ece1;
+      --accent-burgundy: #731b2c;
+      --accent-gold: #b89563;
+      --text-dark: #141210;
+      --text-muted: #5c554f;
+      --border-light: rgba(20, 18, 16, 0.14);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'Space Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: #e5e1d8;
+      color: var(--text-dark);
+      line-height: 1.5;
+      font-size: 9.5pt;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    /* Floating Print Action Toolbar */
+    .print-toolbar {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      z-index: 999;
+      display: flex;
+      gap: 10px;
+      background: rgba(18, 14, 13, 0.92);
+      backdrop-filter: blur(10px);
+      padding: 10px 16px;
+      border-radius: 999px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(197, 168, 128, 0.35);
+    }
+
+    .toolbar-btn {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.2s ease;
+    }
+
+    .toolbar-btn-primary {
+      background: var(--accent-burgundy);
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .toolbar-btn-primary:hover {
+      background: #8f2338;
+    }
+
+    .toolbar-btn-ghost {
+      background: transparent;
+      color: #f6f3ec;
+      border: 1px solid rgba(246, 243, 236, 0.28);
+    }
+
+    .toolbar-btn-ghost:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    /* A4 Page Layout */
+    .book-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      padding: 28px 16px 60px;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      height: 297mm;
+      background: #ffffff;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.14);
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Cover Page */
+    .cover-page {
+      background: var(--bg-cream);
+    }
+
+    .cover-top {
+      height: 55%;
+      background: radial-gradient(circle at 88% 12%, rgba(115, 27, 44, 0.38) 0%, transparent 48%),
+                  radial-gradient(circle at 12% 88%, rgba(197, 168, 128, 0.14) 0%, transparent 45%),
+                  linear-gradient(145deg, #120e0d 0%, #1c1513 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 20mm;
+    }
+
+    .cover-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 9pt;
+      letter-spacing: 0.35em;
+      color: var(--accent-gold);
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .cover-logo-card {
+      background: #ffffff;
+      padding: 26px 46px;
+      border-radius: 14px;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.4);
+      text-align: center;
+      border: 1px solid rgba(197, 168, 128, 0.25);
+    }
+
+    .cover-emblem {
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      background: var(--bg-dark);
+      color: var(--accent-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 16pt;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+    }
+
+    .cover-brand {
+      font-family: var(--font-serif);
+      font-size: 28pt;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--text-dark);
+      line-height: 1.1;
+    }
+
+    .cover-subbrand {
+      font-family: var(--font-mono);
+      font-size: 8pt;
+      letter-spacing: 0.24em;
+      color: var(--accent-burgundy);
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    .cover-bottom {
+      height: 45%;
+      background: var(--bg-cream);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 12mm 22mm 14mm;
+    }
+
+    .cover-title {
+      font-family: var(--font-serif);
+      font-size: 32pt;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .cover-desc {
+      font-size: 11pt;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .cover-divider {
+      width: 90px;
+      height: 1.5px;
+      background: var(--accent-gold);
+      margin: 0 auto 16px;
+    }
+
+    .cover-tagline {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 12pt;
+      color: var(--accent-burgundy);
+      letter-spacing: 0.05em;
+      margin-bottom: 22px;
+    }
+
+    .cover-ush-logo {
+      width: 66px;
+      height: 66px;
+      margin: 0 auto 10px;
+      display: block;
+    }
+
+    .cover-ush-logo-img {
+      width: 76px;
+      height: auto;
+      margin: 0 auto 8px;
+      display: block;
+      mix-blend-mode: multiply;
+    }
+
+    .cover-meta {
+      margin-top: auto;
+      font-size: 9pt;
+      color: var(--text-muted);
+    }
+
+    .cover-meta strong {
+      display: block;
+      color: var(--text-dark);
+      font-size: 10pt;
+      margin-bottom: 2px;
+    }
+
+    /* Inner Pages Chrome */
+    .page-inner {
+      padding: 13mm 16mm 16mm;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .running-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .rh-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rh-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--bg-dark);
+      color: var(--accent-gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 9pt;
+      font-weight: 600;
+    }
+
+    .rh-title {
+      font-family: var(--font-serif);
+      font-size: 11pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--text-dark);
+    }
+
+    .rh-right {
+      font-size: 7.8pt;
+      color: var(--text-muted);
+    }
+
+    .running-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.8pt;
+      color: var(--text-muted);
+    }
+
+    /* Typography Inside Pages */
+    .chapter-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 7.5pt;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 3px;
+    }
+
+    h1.page-h1 {
+      font-family: var(--font-serif);
+      font-size: 22pt;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.15;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      border-bottom: 1.5px solid var(--text-dark);
+    }
+
+    h2.sec-h2 {
+      font-family: var(--font-serif);
+      font-size: 13.5pt;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 12px 0 6px;
+    }
+
+    p.lead {
+      font-size: 9.2pt;
+      color: var(--text-dark);
+      line-height: 1.55;
+      margin-bottom: 10px;
+    }
+
+    p.muted {
+      font-size: 8.6pt;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    code.inline-code {
+      font-family: var(--font-mono);
+      font-size: 8pt;
+      background: #f1ede4;
+      color: var(--accent-burgundy);
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+
+    /* Tables */
+    table.doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 6px 0 12px;
+      font-size: 8.4pt;
+    }
+
+    table.doc-table th {
+      background: var(--bg-dark);
+      color: #fff;
+      text-align: left;
+      padding: 6px 9px;
+      font-weight: 600;
+      font-size: 8.2pt;
+    }
+
+    table.doc-table td {
+      padding: 5.5px 9px;
+      border-bottom: 1px solid rgba(20, 18, 16, 0.09);
+      vertical-align: top;
+    }
+
+    table.doc-table tr:nth-child(even) td {
+      background: #faf8f4;
+    }
+
+    /* Grid & Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 10px 0 12px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 8px 0 12px;
+    }
+
+    .soft-card {
+      background: var(--bg-soft);
+      border-radius: 6px;
+      padding: 10px 12px;
+    }
+
+    .soft-card h4 {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 4px;
+    }
+
+    .soft-card p {
+      font-size: 8pt;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .callout-box {
+      background: var(--bg-callout);
+      border-left: 3.5px solid var(--accent-burgundy);
+      border-radius: 0 6px 6px 0;
+      padding: 9px 12px;
+      margin: 10px 0;
+      font-size: 8.4pt;
+      color: var(--text-dark);
+      line-height: 1.5;
+    }
+
+    /* TOC & Figure List */
+    .toc-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 4px;
+      border-bottom: 1px solid rgba(20, 18, 16, 0.08);
+      font-size: 8.6pt;
+    }
+
+    .toc-row span.toc-chap {
+      color: var(--accent-burgundy);
+      font-weight: 700;
+      width: 58px;
+      display: inline-block;
+    }
+
+    .fig-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 18px;
+      margin-bottom: 8px;
+    }
+
+    .fig-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 2px;
+      border-bottom: 1px solid rgba(20, 18, 16, 0.07);
+      font-size: 8.1pt;
+    }
+
+    .fig-row span.fig-id {
+      color: var(--accent-burgundy);
+      font-weight: 700;
+      width: 48px;
+      display: inline-block;
+    }
+
+    /* Flow Pills */
+    .flow-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 6px 0 10px;
+    }
+
+    .flow-pill {
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 7.8pt;
+      font-weight: 600;
+      color: #fff;
+      background: var(--bg-dark);
+    }
+
+    .flow-pill.burgundy { background: var(--accent-burgundy); }
+    .flow-pill.gold { background: #8f6f42; }
+    .flow-pill.olive { background: #3f4a3c; }
+    .flow-arrow { color: var(--accent-gold); font-weight: 700; font-size: 9pt; }
+
+    /* Step List */
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .step-item {
+      display: flex;
+      gap: 9px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: var(--bg-dark);
+      color: #fff;
+      font-size: 7.8pt;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-body h5 {
+      font-size: 8.6pt;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .step-body p {
+      font-size: 8pt;
+      color: var(--text-muted);
+      line-height: 1.42;
+    }
+
+    /* Visual Figures / Screenshots */
+    .figure-frame {
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--bg-cream);
+      padding: 8px;
+    }
+
+    .figure-caption {
+      font-size: 7.7pt;
+      color: var(--text-muted);
+      margin-top: 4px;
+      margin-bottom: 8px;
+    }
+
+    .figure-caption strong {
+      color: var(--text-dark);
+    }
+
+    .mini-navbar {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-light);
+      border-radius: 5px;
+      padding: 8px 12px;
+    }
+
+    .mini-navbar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(20, 18, 16, 0.08);
+      font-size: 7pt;
+    }
+
+    .mini-navbar-links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      padding-top: 6px;
+      font-size: 6.8pt;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+    }
+
+    .mini-hero-preview {
+      background: var(--bg-dark);
+      color: #fff;
+      border-radius: 5px;
+      padding: 12px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .mini-hero-preview img {
+      width: 100%;
+      height: 105px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    .mini-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    .mini-prod-card {
+      background: #fff;
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      overflow: hidden;
+      padding: 4px;
+    }
+
+    .mini-prod-card img {
+      width: 100%;
+      height: 62px;
+      object-fit: cover;
+      border-radius: 3px;
+    }
+
+    .mini-prod-card .t {
+      font-size: 6.5pt;
+      font-weight: 600;
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mini-prod-card .p {
+      font-family: var(--font-mono);
+      font-size: 6.3pt;
+      color: var(--accent-burgundy);
+    }
+
+    .cat-box {
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      padding: 8px 10px;
+      background: #fff;
+    }
+
+    .cat-box-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5px;
+    }
+
+    .cat-box-head h4 {
+      font-family: var(--font-serif);
+      font-size: 11.5pt;
+      font-weight: 700;
+    }
+
+    .cat-box-head span {
+      font-size: 7.2pt;
+      color: var(--text-muted);
+    }
+
+    .cat-price-pill {
+      background: var(--bg-soft);
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      padding: 3px 6px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+      text-align: center;
+      color: var(--text-dark);
+      font-weight: 700;
+    }
+
+    .cat-list {
+      list-style: none;
+      font-size: 7.4pt;
+      line-height: 1.5;
+      color: var(--text-dark);
+    }
+
+    .best-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 5.5pt;
+      background: #f3e8d6;
+      color: #8a5d22;
+      padding: 0 3px;
+      border-radius: 2px;
+      font-weight: 700;
+      margin-left: 3px;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .print-toolbar {
+        display: none !important;
+      }
+      .book-wrapper {
+        padding: 0;
+        gap: 0;
+      }
+      .page {
+        box-shadow: none;
+        margin: 0;
+        page-break-after: always;
+        break-after: page;
+      }
+      .page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Print / Navigation Controls -->
+  <div class="print-toolbar">
+    <a href="index.html" class="toolbar-btn toolbar-btn-ghost">&larr; Kembali ke Website</a>
+    <button onclick="window.print()" class="toolbar-btn toolbar-btn-primary">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+      Cetak / Simpan PDF (A4)
+    </button>
+  </div>
+
+  <div class="book-wrapper">
+
+    <!-- =========================================================
+         HALAMAN SAMPUL (COVER)
+         ========================================================= -->
+    <section class="page cover-page">
+      <div class="cover-top">
+        <div class="cover-eyebrow">Manual Book</div>
+        <div class="cover-logo-card">
+          <div class="cover-emblem">VA</div>
+          <div class="cover-brand">VINCULO DE AMOR</div>
+          <div class="cover-subbrand">Contemporary Streetwear &amp; Archive</div>
+        </div>
+      </div>
+      <div class="cover-bottom">
+        <h1 class="cover-title">Panduan Penggunaan</h1>
+        <p class="cover-desc">Website E-Commerce &amp; Arsip Digital Vinculo De Amor</p>
+        <div class="cover-divider"></div>
+        <div class="cover-tagline">Define &middot; Craft &middot; Comfort</div>
+        <div class="cover-meta">
+          <img src="aset/USH.png" alt="Logo Universitas Sugeng Hartono" class="cover-ush-logo-img" onerror="this.style.display='none'; document.getElementById('ushFallbackSvg').style.display='block';" />
+          <svg id="ushFallbackSvg" style="display: none;" class="cover-ush-logo" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Universitas Sugeng Hartono">
+            <defs>
+              <path id="ushTopArc" d="M 20,60 A 40,40 0 1,1 100,60" />
+              <path id="ushBottomArc" d="M 15,63 A 45,45 0 0,0 105,63" />
+            </defs>
+            <circle cx="60" cy="60" r="57" fill="#14244d" stroke="#ffffff" stroke-width="2" />
+            <circle cx="60" cy="60" r="35" fill="#14244d" stroke="#c8a02e" stroke-width="1.5" />
+            <ellipse cx="60" cy="60" rx="16" ry="33" fill="none" stroke="#c8a02e" stroke-width="1" opacity="0.8" />
+            <line x1="25" y1="60" x2="95" y2="60" stroke="#c8a02e" stroke-width="1" opacity="0.8" />
+            <line x1="30" y1="44" x2="90" y2="44" stroke="#c8a02e" stroke-width="0.9" opacity="0.7" />
+            <line x1="30" y1="76" x2="90" y2="76" stroke="#c8a02e" stroke-width="0.9" opacity="0.7" />
+            <line x1="60" y1="25" x2="60" y2="95" stroke="#c8a02e" stroke-width="1" opacity="0.8" />
+            <path d="M 21,76 C 17,64 17,50 22,40" fill="none" stroke="#c8a02e" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 3.5" />
+            <path d="M 99,76 C 103,64 103,50 98,40" fill="none" stroke="#c8a02e" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 3.5" />
+            <text fill="#ffffff" font-family="Cormorant Garamond, Georgia, serif" font-size="10.2" font-weight="700" letter-spacing="2.2">
+              <textPath href="#ushTopArc" startOffset="50%" text-anchor="middle">UNIVERSITAS</textPath>
+            </text>
+            <text fill="#ffffff" font-family="Cormorant Garamond, Georgia, serif" font-size="9.2" font-weight="700" letter-spacing="1.6">
+              <textPath href="#ushBottomArc" startOffset="50%" text-anchor="middle">SUGENG HARTONO</textPath>
+            </text>
+            <text x="60" y="68" text-anchor="middle" fill="#ffffff" stroke="#14244d" stroke-width="2" paint-order="stroke" font-family="Cormorant Garamond, Georgia, serif" font-size="25" font-weight="700" letter-spacing="1">USH</text>
+          </svg>
+          <strong>Inez Eka Putri</strong>
+          Universitas Sugeng Hartono &middot; 2026
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 1: HKI, DAFTAR ISI, DAFTAR GAMBAR
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand">
+            <span class="rh-badge">VA</span>
+            <span class="rh-title">VINCULO DE AMOR</span>
+          </div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <h1 class="page-h1">Hak Kekayaan Intelektual</h1>
+
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 26%;">Keterangan</th>
+              <th>Data</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Judul karya</strong></td><td>Panduan Penggunaan Website VINCULO DE AMOR: Contemporary Streetwear &amp; Archive</td></tr>
+            <tr><td><strong>Pemilik / Pencipta</strong></td><td>Inez Eka Putri</td></tr>
+            <tr><td><strong>Institusi</strong></td><td>Universitas Sugeng Hartono</td></tr>
+            <tr><td><strong>Tahun</strong></td><td>2026</td></tr>
+            <tr><td><strong>Jenis karya</strong></td><td>Buku panduan penggunaan sistem (Manual Book) untuk website e-commerce streetwear berbasis HTML5, CSS3, &amp; JavaScript</td></tr>
+            <tr><td><strong>Alamat Lokal</strong></td><td><code class="inline-code">http://localhost:8080/</code> (Folder proyek: <code class="inline-code">vinculodeamor</code>)</td></tr>
+            <tr><td><strong>Kanal Order Resmi</strong></td><td>WhatsApp Concierge <code class="inline-code">+62 878-6453-0393</code> &middot; <code class="inline-code">concierge@vinculodeamor.co</code></td></tr>
+          </tbody>
+        </table>
+
+        <p class="muted" style="margin-bottom: 10px;">
+          &copy; 2026 Universitas Sugeng Hartono. Seluruh hak cipta dilindungi. Isi buku panduan ini tidak boleh diperbanyak, disebarluaskan, atau diubah, baik sebagian maupun seluruhnya, tanpa izin tertulis dari pencipta.
+        </p>
+
+        <h2 class="sec-h2">Daftar Isi</h2>
+        <div>
+          <div class="toc-row"><div><span class="toc-chap">Bab 1</span>Deskripsi Ciptaan</div><strong>2</strong></div>
+          <div class="toc-row"><div><span class="toc-chap">Bab 2</span>Teknologi dan Kebutuhan Sistem</div><strong>3</strong></div>
+          <div class="toc-row"><div><span class="toc-chap">Bab 3</span>Struktur Website dan Alur Sistem</div><strong>4</strong></div>
+          <div class="toc-row"><div><span class="toc-chap">Bab 4</span>Panduan Pelanggan (Home, Katalog, Keranjang, WhatsApp, Journal, Contact)</div><strong>5</strong></div>
+          <div class="toc-row"><div><span class="toc-chap">Bab 5</span>Panduan Pengelola Website &amp; Server Lokal</div><strong>9</strong></div>
+          <div class="toc-row"><div><span class="toc-chap">Bab 6</span>Katalog Produk Lengkap (23 Item &middot; 5 Kategori)</div><strong>10</strong></div>
+          <div class="toc-row"><div><span class="toc-chap">Bab 7</span>Bantuan, FAQ, dan Referensi Proyek</div><strong>11</strong></div>
+        </div>
+
+        <h2 class="sec-h2">Daftar Gambar</h2>
+        <div class="fig-grid">
+          <div class="fig-row"><div><span class="fig-id">Gbr 1</span>Bilah navigasi header 6 menu</div><span>4</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 7</span>Keranjang &amp; Checkout WhatsApp</div><span>7</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 2</span>Footer &amp; newsletter archive</div><span>4</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 8</span>Editorial Banner &amp; Audio K.</div><span>7</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 3</span>Halaman Home (Hero Store)</div><span>5</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 9</span>Halaman Our Story &amp; Timeline</div><span>8</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 4</span>See The Product (23 Item)</div><span>5</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 10</span>Style Journal &amp; Essay Modal</div><span>8</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 5</span>Halaman Collections &amp; Capsule</div><span>6</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 11</span>Halaman Contact &amp; The Flagship</div><span>8</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 6</span>Signature Spotlight &amp; Most Req.</div><span>6</span></div>
+          <div class="fig-row"><div><span class="fig-id">Gbr 12</span>Struktur Berkas &amp; Folder Aset</div><span>9</span></div>
+        </div>
+
+        <div class="callout-box">
+          <strong>Cara memakai buku ini.</strong> Pengunjung/pelanggan cukup membaca <strong>Bab 3</strong> dan <strong>Bab 4</strong> untuk memahami cara memilih produk, mengganti mata uang (<code class="inline-code">IDN Rp</code> / <code class="inline-code">USD</code>), dan checkout via WhatsApp. Pemilik website langsung ke <strong>Bab 5</strong> untuk pengelolaan gambar, harga, dan server lokal.
+        </div>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 1</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 2: BAB 1 - DESKRIPSI CIPTAAN
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <div class="chapter-eyebrow">Bab 01 &middot; Pendahuluan</div>
+        <h1 class="page-h1">Deskripsi Ciptaan</h1>
+
+        <p class="lead">
+          <strong>VINCULO DE AMOR</strong> (bermakna <em>"Bond of Love"</em>) adalah platform etalase digital dan arsip fashion streetwear kontemporer yang memadukan estetika editorial mewah dengan kenyamanan material kelas berat (<em>heavyweight textiles</em>). Website ini merapikan pengalaman belanja dari penjelajahan 23 item lookbook, pemilihan kategori dan pengurutan harga, penyimpanan favorit, hingga konversi mata uang otomatis.
+        </p>
+        <p class="lead">
+          Seluruh harga dasar produk ditetapkan dalam dolar AS (<code class="inline-code">USD</code>) dan dapat dikonversi seketika ke Rupiah (<code class="inline-code">IDN / Rp</code>), Euro (<code class="inline-code">EUR</code>), Poundsterling (<code class="inline-code">GBP</code>), atau Yen (<code class="inline-code">JPY</code>). Saat pembeli menekan tombol Checkout pada tas belanja, sistem merangkai rincian pesanan dan langsung mengarahkannya ke WhatsApp resmi toko (<code class="inline-code">087864530393</code>).
+        </p>
+
+        <div class="grid-3">
+          <div class="soft-card">
+            <h4>23 Archive Pieces</h4>
+            <p>Katalog lengkap AW26 mulai dari jersey, hoodie 480 GSM, jaket kulit &amp; denim, celana cargo, tas kristal, hingga kacamata &amp; sneakers.</p>
+          </div>
+          <div class="soft-card">
+            <h4>Multi-Currency Live</h4>
+            <p>Dukungan penuh mata uang <strong>IDN (Rp)</strong>, USD, EUR, GBP, dan JPY yang tersimpan otomatis lintas halaman lewat <code class="inline-code">localStorage</code>.</p>
+          </div>
+          <div class="soft-card">
+            <h4>Direct WhatsApp Order</h4>
+            <p>Keranjang tidak memunculkan pop-up paksa saat tambah produk, dan tombol checkout langsung mengirim rincian rapi ke WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top: 6px;">
+          <div>
+            <h2 class="sec-h2" style="margin-top: 4px;">Informasi Operasional</h2>
+            <table class="doc-table">
+              <tbody>
+                <tr><td style="width: 34%;"><strong>Flagship</strong></td><td>1-28-4 Jinnan, Shibuya-ku, Tokyo 150-0041</td></tr>
+                <tr><td><strong>Jam Buka</strong></td><td>Senin&ndash;Kamis 12.00&ndash;20.00 &middot; Jum&ndash;Sab s/d 21.00 &middot; Min 11.00&ndash;19.00 JST</td></tr>
+                <tr><td><strong>WhatsApp</strong></td><td>+62 878-6453-0393 (Direct Checkout &amp; Concierge)</td></tr>
+                <tr><td><strong>Email</strong></td><td>concierge@vinculodeamor.co</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h2 class="sec-h2" style="margin-top: 4px;">Tujuan Pembuatan</h2>
+            <ul style="padding-left: 16px; font-size: 8.2pt; line-height: 1.55; color: var(--text-dark);">
+              <li style="margin-bottom: 5px;"><strong>Bisnis.</strong> Menghadirkan katalog streetwear berestetika editorial yang terhubung langsung ke WhatsApp untuk mempercepat konversi pesanan.</li>
+              <li style="margin-bottom: 5px;"><strong>Teknis.</strong> Menyediakan website multi-halaman responsif dengan persistensi keranjang, pemutar audio MP3 terintegrasi, dan server lokal PowerShell ringan.</li>
+              <li><strong>Pengalaman Pengguna.</strong> Memberikan kebebasan memilih banyak item tanpa terganggu pop-up keranjang yang terus terbuka.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2 class="sec-h2">Fitur Utama Website</h2>
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 26%;">Fitur</th>
+              <th>Keterangan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Fresh Arrivals (23 Item)</strong></td><td>Galeri 23 foto produk (<code class="inline-code">aset/1</code> s/d <code class="inline-code">aset/23</code>) dengan 5 tab filter kategori dan tombol <em>+ Quick Add</em>.</td></tr>
+            <tr><td><strong>6 Halaman Terdedikasi</strong></td><td>Halaman terpisah untuk <em>Home</em>, <em>See The Product</em>, <em>Collections</em>, <em>Our Story</em>, <em>Style Journal</em>, dan <em>Contact</em>.</td></tr>
+            <tr><td><strong>Pemilih Mata Uang</strong></td><td>Konversi instan ke <code class="inline-code">IDN (Rp)</code> (<code class="inline-code">1 USD = Rp 16.000</code>), USD, EUR, GBP, dan JPY di seluruh produk &amp; keranjang.</td></tr>
+            <tr><td><strong>Keranjang Tanpa Auto-Popup</strong></td><td>Menambah item hanya memperbarui badge keranjang &amp; menampilkan notifikasi <em>toast</em> singkat.</td></tr>
+            <tr><td><strong>Checkout via WhatsApp</strong></td><td>Menyusun daftar item, ukuran, warna, jumlah, dan total estimasi lalu membuka <code class="inline-code">wa.me/6287864530393</code>.</td></tr>
+            <tr><td><strong>Audio Visual Campaign</strong></td><td>Pemutar lagu MP3 bawaan <em>"K. &ndash; Cigarettes After Sex"</em> (<code class="inline-code">05:19</code>) dengan equalizer &amp; progress bar klik-geser.</td></tr>
+            <tr><td><strong>Style Journal &amp; Concierge</strong></td><td>Modal pembaca esai editorial interaktif, live chat asisten concierge, serta status buka Flagship real-time (JST).</td></tr>
+          </tbody>
+        </table>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 2</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 3: BAB 2 - TEKNOLOGI & KEBUTUHAN SISTEM
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <div class="chapter-eyebrow">Bab 02 &middot; Tech Stack</div>
+        <h1 class="page-h1">Teknologi dan Kebutuhan Sistem</h1>
+
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 18%;">Lapisan</th>
+              <th style="width: 28%;">Teknologi</th>
+              <th>Fungsi dalam Website</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Struktur &amp; Tampilan</strong></td><td>HTML5 &amp; CSS3 Custom Design System</td><td>6 halaman web responsif dengan palet editorial (<code class="inline-code">#f6f3ec</code> krem &amp; <code class="inline-code">#120e0d</code> obsidian), CSS Grid/Flexbox, dan animasi halus.</td></tr>
+            <tr><td><strong>Tipografi</strong></td><td>Google Fonts (Cormorant Garamond, Plus Jakarta Sans, Space Mono)</td><td>Judul editorial serif klasik, isi teks modern bersih, serta label harga/metadata bergaya monospaced.</td></tr>
+            <tr><td><strong>Interaktivitas</strong></td><td>Vanilla JavaScript (ES6+)</td><td>Filter kategori, pencarian nama produk, pengurutan harga, kalkulator kurs mata uang, modal esai, FAQ, dan audio player.</td></tr>
+            <tr><td><strong>Persistensi Data</strong></td><td>Browser <code class="inline-code">localStorage</code></td><td>Menyimpan <code class="inline-code">vinculo_cart</code>, <code class="inline-code">vinculo_currency</code>, dan <code class="inline-code">vinculo_wishlist</code> agar tetap utuh saat berpindah halaman.</td></tr>
+            <tr><td><strong>Integrasi Order</strong></td><td>WhatsApp Click-to-Chat (<code class="inline-code">wa.me</code>)</td><td>Meneruskan rincian keranjang belanja maupun formulir pertanyaan halaman Contact langsung ke WhatsApp <code class="inline-code">087864530393</code>.</td></tr>
+            <tr><td><strong>Audio Media</strong></td><td>HTML5 <code class="inline-code">&lt;audio&gt;</code> API</td><td>Memutar trek lokal <code class="inline-code">K. - Cigarettes After Sex.mp3</code> lengkap dengan pengatur waktu dan <em>seek bar</em>.</td></tr>
+            <tr><td><strong>Server Lokal</strong></td><td>PowerShell <code class="inline-code">HttpListener</code> (<code class="inline-code">serve.ps1</code>)</td><td>Menyajikan website secara lokal di <code class="inline-code">http://localhost:8080/</code> dengan dukungan MIME <code class="inline-code">.jfif</code>, <code class="inline-code">.jpeg</code>, <code class="inline-code">.png</code>, dan <code class="inline-code">.mp3</code>.</td></tr>
+          </tbody>
+        </table>
+
+        <h2 class="sec-h2">Kebutuhan Sistem Pengguna &amp; Pengelola</h2>
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 20%;">Komponen</th>
+              <th style="width: 40%;">Pelanggan / Pengunjung</th>
+              <th style="width: 40%;">Pengelola / Pemilik Website</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Perangkat</strong></td><td>Smartphone (Android/iOS), tablet, laptop, atau PC desktop.</td><td>PC atau laptop Windows (untuk menjalankan <code class="inline-code">serve.ps1</code> &amp; mengedit file).</td></tr>
+            <tr><td><strong>Browser</strong></td><td>Google Chrome, Microsoft Edge, Safari, atau Firefox versi terbaru dengan JavaScript aktif.</td><td>Browser modern + editor kode (VS Code / Antigravity) untuk pembaruan konten.</td></tr>
+            <tr><td><strong>Aplikasi Tambahan</strong></td><td>Aplikasi <strong>WhatsApp</strong> (HP atau WhatsApp Web) untuk mengirim pesanan checkout.</td><td>Windows PowerShell (bawaan Windows) untuk menjalankan server lokal port 8080.</td></tr>
+            <tr><td><strong>Koneksi</strong></td><td>Koneksi internet untuk memuat font Google Fonts dan membuka WhatsApp.</td><td>Lokal (<code class="inline-code">localhost:8080</code>) untuk pratinjau; internet untuk uji tautan WhatsApp.</td></tr>
+          </tbody>
+        </table>
+
+        <h2 class="sec-h2">Peta Berkas Utama Proyek (<code class="inline-code">vinculodeamor</code>)</h2>
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 28%;">Nama Berkas / Folder</th>
+              <th>Peran Teknis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code class="inline-code">index.html</code></td><td>Halaman beranda utama (12 section lengkap dari Hero sampai Footer).</td></tr>
+            <tr><td><code class="inline-code">see-the-product.html</code></td><td>Halaman katalog penuh berisi seluruh 23 item + sortir harga + Spotlight.</td></tr>
+            <tr><td><code class="inline-code">collections.html</code></td><td>Halaman divisi kapsul koleksi, pencarian, dan kurasi kategori.</td></tr>
+            <tr><td><code class="inline-code">our-story.html</code></td><td>Halaman manifesto brand, lini masa 2021&ndash;2026, jaringan brand, &amp; standar kain.</td></tr>
+            <tr><td><code class="inline-code">style-journal.html</code></td><td>Halaman artikel editorial, filter topik, modal pembaca esai, &amp; pemutar lagu.</td></tr>
+            <tr><td><code class="inline-code">contact.html</code></td><td>Halaman formulir WhatsApp inquiry, kanal resmi, Tokyo Flagship, &amp; FAQ.</td></tr>
+            <tr><td><code class="inline-code">styles.css</code> &amp; <code class="inline-code">script.js</code></td><td>Pusat seluruh gaya visual editorial dan logika interaktif lintas halaman.</td></tr>
+            <tr><td><code class="inline-code">aset/</code> &amp; <code class="inline-code">images/</code></td><td>Folder penyimpanan seluruh foto produk 1&ndash;23, foto editorial, &amp; audio MP3.</td></tr>
+          </tbody>
+        </table>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 3</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 4: BAB 3 - STRUKTUR WEBSITE & ALUR SISTEM
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <div class="chapter-eyebrow">Bab 03 &middot; Orientasi</div>
+        <h1 class="page-h1">Struktur Website dan Alur Sistem</h1>
+
+        <p class="lead">
+          Seluruh halaman website saling terhubung melalui bilah navigasi header yang konsisten di bagian atas layar serta footer di bagian bawah. Pilihan mata uang, daftar simpan (<em>wishlist</em>), dan keranjang belanja tetap tersimpan secara otomatis saat pengunjung berpindah antar halaman.
+        </p>
+
+        <!-- Gambar 1 -->
+        <div class="figure-frame">
+          <div class="mini-navbar">
+            <div class="mini-navbar-top">
+              <div><strong style="border:1px solid #ccc; padding:2px 5px; border-radius:3px;">USD ($) / IDN (Rp) &#9662;</strong> &nbsp; &#128269; SEARCH</div>
+              <div style="text-align:center;">
+                <span style="display:inline-block; width:16px; height:16px; line-height:16px; border-radius:50%; background:#120e0d; color:#c5a880; font-family:var(--font-serif); font-size:7pt;">VA</span>
+                <div style="font-family:var(--font-serif); font-weight:700; letter-spacing:0.15em; font-size:8pt;">VINCULO DE AMOR</div>
+              </div>
+              <div>&#9825; Wishlist &nbsp;&nbsp; &#128717; Bag (0)</div>
+            </div>
+            <div class="mini-navbar-links">
+              <span style="border-bottom:1.5px solid #141210;">HOME</span>
+              <span>SEE THE PRODUCT</span>
+              <span>COLLECTIONS</span>
+              <span>OUR STORY</span>
+              <span>STYLE JOURNAL</span>
+              <span>CONTACT</span>
+            </div>
+          </div>
+        </div>
+        <div class="figure-caption"><strong>Gambar 1.</strong> Bilah navigasi header: pemilih mata uang, tombol Search, logo VA VINCULO DE AMOR, wishlist, bag counter, dan 6 menu utama.</div>
+
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 22%;">Menu Navigasi</th>
+              <th style="width: 24%;">File HTML</th>
+              <th>Fungsi Utama Halaman</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>HOME</strong></td><td><code class="inline-code">index.html</code></td><td>Beranda lengkap: Hero Store, Fresh Arrivals (23 item), Categories, Spotlight, Stockists, Audio Banner, Most Requested, &amp; Flagship.</td></tr>
+            <tr><td><strong>SEE THE PRODUCT</strong></td><td><code class="inline-code">see-the-product.html</code></td><td>Katalog penuh 23 item dengan pencarian, filter kategori, sortir harga termurah/termahal, serta Signature Spotlight.</td></tr>
+            <tr><td><strong>COLLECTIONS</strong></td><td><code class="inline-code">collections.html</code></td><td>Tampilan pembagian kapsul koleksi (Hoodies, Tees, Outerwear, Bottoms, Accessories) dengan pencarian cepat.</td></tr>
+            <tr><td><strong>OUR STORY</strong></td><td><code class="inline-code">our-story.html</code></td><td>Filosofi brand, lini masa 2021&ndash;2026, daftar brand kolaborator (The Brands), dan standar material 320/480 GSM.</td></tr>
+            <tr><td><strong>STYLE JOURNAL</strong></td><td><code class="inline-code">style-journal.html</code></td><td>Kumpulan esai editorial mode, filter topik, modal baca artikel lengkap, serta pemutar lagu kampanye.</td></tr>
+            <tr><td><strong>CONTACT</strong></td><td><code class="inline-code">contact.html</code></td><td>Formulir pesan yang langsung diteruskan ke WhatsApp, kontak resmi, status Flagship real-time JST, &amp; FAQ.</td></tr>
+          </tbody>
+        </table>
+
+        <!-- Gambar 2 -->
+        <div class="figure-frame" style="background: var(--bg-dark); color: #f6f3ec; padding: 10px 14px;">
+          <div style="display:flex; justify-content:space-between; font-size:7pt; gap:12px;">
+            <div style="max-width:35%;">
+              <div style="font-family:var(--font-serif); font-size:9.5pt; letter-spacing:0.12em; margin-bottom:4px;">VINCULO DE AMOR</div>
+              <div style="color:#a69f97; font-size:6.6pt;">Contemporary streetwear and ready-to-wear archive.</div>
+            </div>
+            <div><strong style="color:#c5a880;">Collection / Nav</strong><br/><span style="color:#a69f97;">Home &middot; See The Product &middot; Collections</span></div>
+            <div><strong style="color:#c5a880;">The Archive Circle</strong><br/><span style="background:#221c19; padding:2px 6px; border-radius:2px; display:inline-block; margin-top:3px;">Enter your email [ Join ]</span></div>
+          </div>
+          <div style="border-top:1px solid rgba(255,255,255,0.12); margin-top:7px; padding-top:5px; display:flex; justify-content:space-between; font-size:6.3pt; color:#a69f97;">
+            <span>&copy; 2026 VINCULO DE AMOR. ALL RIGHTS RESERVED.</span>
+            <span>Privacy Policy &middot; Terms of Service</span>
+          </div>
+        </div>
+        <div class="figure-caption"><strong>Gambar 2.</strong> Luxury Footer: deskripsi brand, tautan navigasi cepat, formulir langganan newsletter, dan hak cipta.</div>
+
+        <h2 class="sec-h2">Alur Sistem Pemesanan</h2>
+        <p class="muted" style="margin-bottom: 4px;"><strong>ALUR PELANGGAN</strong></p>
+        <div class="flow-row">
+          <span class="flow-pill">1. Pilih Mata Uang</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill">2. Klik + Quick Add</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill olive">3. Buka Tas Belanja</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill gold">4. Klik Checkout via WhatsApp</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill burgundy">5. Pesan ke 087864530393</span>
+        </div>
+        <p class="muted" style="margin-bottom: 4px;"><strong>ALUR PENGELOLA / ADMIN TOKO</strong></p>
+        <div class="flow-row">
+          <span class="flow-pill">Terima Chat Rincian Order</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill gold">Cek Stok &amp; Ukuran</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill olive">Konfirmasi Ongkir &amp; Bayar</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill burgundy">Kirim Paket (Kurir / DHL)</span>
+        </div>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 4</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 5: BAB 4 - PANDUAN PELANGGAN (4.1 HOME & 4.2 SEE THE PRODUCT)
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <div class="chapter-eyebrow">Bab 04 &middot; Untuk Pelanggan</div>
+        <h1 class="page-h1">Panduan Penggunaan Pelanggan</h1>
+
+        <p class="lead">
+          Urutan belanja dirancang ringkas agar pelanggan nyaman memilih beberapa item sekaligus sebelum melakukan konfirmasi di WhatsApp:
+        </p>
+        <div class="flow-row" style="margin-bottom: 12px;">
+          <span class="flow-pill">1. Jelajah Home / Katalog</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill gold">2. Atur Mata Uang</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill olive">3. + Quick Add (Tanpa Popup)</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill">4. Cek Tas Belanja</span><span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill burgundy">5. Checkout WhatsApp</span>
+        </div>
+
+        <h2 class="sec-h2">4.1 Halaman Home (<code class="inline-code">index.html</code>)</h2>
+        <div class="grid-2" style="align-items: center;">
+          <div>
+            <div class="figure-frame" style="padding: 5px;">
+              <div class="mini-hero-preview">
+                <div>
+                  <div style="font-family:var(--font-mono); font-size:6pt; color:#c5a880;">AW26 ARCHIVE</div>
+                  <div style="font-family:var(--font-serif); font-size:15pt; line-height:1.05; margin:4px 0;">Define Your<br/>Comfort</div>
+                  <div style="font-size:6.4pt; color:#a69f97; margin-bottom:7px;">Contemporary silhouettes &amp; heavyweight textiles.</div>
+                  <span style="background:#fff; color:#141210; font-size:6pt; font-weight:700; padding:3px 7px; border-radius:2px;">Discover Collection</span>
+                </div>
+                <img src="aset/foto.png" alt="Hero Store Vinculo De Amor" />
+              </div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 3.</strong> Tampilan Hero Halaman Home (<code class="inline-code">aset/foto.png</code>).</div>
+          </div>
+          <div class="step-list">
+            <div class="step-item"><span class="step-num">1</span><div class="step-body"><h5>Kenali Identitas &amp; Hero</h5><p>Bagian atas menampilkan pengumuman gratis ongkir internasional di atas $150 serta foto flagship interior (<code class="inline-code">aset/foto.png</code>).</p></div></div>
+            <div class="step-item"><span class="step-num">2</span><div class="step-body"><h5>Navigasi Cepat CTA</h5><p>Tekan tombol <strong>Discover Collection</strong> untuk langsung menuju etalase 23 produk, atau <strong>View Lookbook</strong> menuju Signature Spotlight.</p></div></div>
+            <div class="step-item"><span class="step-num">3</span><div class="step-body"><h5>Gulir Section Lengkap</h5><p>Di bawah Fresh Arrivals tersedia <em>Categories</em> interaktif, <em>Final Transit</em> (daftar stockist global), <em>The Brands</em>, serta <em>Most Requested</em>.</p></div></div>
+          </div>
+        </div>
+
+        <h2 class="sec-h2">4.2 Fresh Arrivals &amp; Halaman See The Product (<code class="inline-code">see-the-product.html</code>)</h2>
+        <div class="grid-2" style="align-items: center; margin-top: 6px;">
+          <div>
+            <div class="figure-frame">
+              <div style="font-family:var(--font-mono); font-size:6.3pt; color:#731b2c; margin-bottom:5px;">ALL ITEMS (23) &bull; TEES (9) &bull; HOODIES (2) &bull; OUTERWEAR (2) &bull; BOTTOMS (5) &bull; ACC (5)</div>
+              <div class="mini-grid-4">
+                <div class="mini-prod-card"><img src="aset/1.jfif" alt="Produk 1"/><div class="t">Olive Waffle Set</div><div class="p">$115 / Rp 1,84jt</div></div>
+                <div class="mini-prod-card"><img src="aset/4.jfif" alt="Produk 4"/><div class="t">Champs Racing</div><div class="p">$210 / Rp 3,36jt</div></div>
+                <div class="mini-prod-card"><img src="aset/13.jpeg" alt="Produk 13"/><div class="t">Heavy Terry Hoodie</div><div class="p">$140 / Rp 2,24jt</div></div>
+                <div class="mini-prod-card"><img src="aset/23.jfif" alt="Produk 23"/><div class="t">Crimson Cat-Eye</div><div class="p">$130 / Rp 2,08jt</div></div>
+              </div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 4.</strong> Katalog 23 produk lengkap dengan filter kategori, pencarian, dan kartu produk.</div>
+          </div>
+          <div class="step-list">
+            <div class="step-item"><span class="step-num">1</span><div class="step-body"><h5>Saring 23 Produk Berdasarkan Kategori</h5><p>Pilih tab <strong>All Items (23)</strong>, <strong>Tees &amp; Jerseys (9)</strong>, <strong>Hoodies &amp; Knits (2)</strong>, <strong>Outerwear (2)</strong>, <strong>Bottoms (5)</strong>, atau <strong>Accessories &amp; Footwear (5)</strong>.</p></div></div>
+            <div class="step-item"><span class="step-num">2</span><div class="step-body"><h5>Cari Nama &amp; Urutkan Harga</h5><p>Pada halaman <em>See The Product</em>, ketik nama item di kotak <strong>Search product name</strong> atau ubah urutan <strong>Price: Low to High / High to Low</strong>.</p></div></div>
+            <div class="step-item"><span class="step-num">3</span><div class="step-body"><h5>Simpan Wishlist &amp; Quick Add</h5><p>Klik ikon hati di kanan atas foto untuk menyimpan ke wishlist, atau tekan <strong>+ Quick Add</strong> saat kursor diarahkan ke foto produk.</p></div></div>
+          </div>
+        </div>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 5</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 6: 4.3 COLLECTIONS & 4.4 SPOTLIGHT + MOST REQUESTED
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <h2 class="sec-h2" style="margin-top: 2px;">4.3 Halaman Collections (<code class="inline-code">collections.html</code>)</h2>
+        <div class="grid-2" style="align-items: center;">
+          <div class="step-list">
+            <div class="step-item"><span class="step-num">1</span><div class="step-body"><h5>Pilih Disiplin Kapsul</h5><p>Di bagian atas halaman <em>Collections</em> tampil 4 kartu besar: <strong>Hoodies &amp; Heavy Sweats</strong> (480 GSM), <strong>Graphic &amp; Layered Tees</strong> (320 GSM), <strong>Architectural Outerwear</strong>, dan <strong>Utility Bottoms</strong>.</p></div></div>
+            <div class="step-item"><span class="step-num">2</span><div class="step-body"><h5>Filter Otomatis Saat Diklik</h5><p>Mengklik salah satu kartu kapsul akan menggulir layar ke daftar produk sekaligus menyaring item yang sesuai.</p></div></div>
+            <div class="step-item"><span class="step-num">3</span><div class="step-body"><h5>Pencarian Kata Kunci</h5><p>Gunakan input pencarian di toolbar koleksi untuk menyaring nama pakaian secara langsung tanpa memuat ulang halaman.</p></div></div>
+          </div>
+          <div>
+            <div class="figure-frame">
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">
+                <div style="position:relative; border-radius:4px; overflow:hidden; height:74px; background:#120e0d;">
+                  <img src="aset/13.jpeg" alt="Hoodies" style="width:100%; height:100%; object-fit:cover; opacity:0.65;"/>
+                  <div style="position:absolute; bottom:5px; left:7px; color:#fff; font-size:7pt; font-weight:700;">01. Hoodies &amp; Sweats</div>
+                </div>
+                <div style="position:relative; border-radius:4px; overflow:hidden; height:74px; background:#120e0d;">
+                  <img src="aset/18.jfif" alt="Tees" style="width:100%; height:100%; object-fit:cover; opacity:0.65;"/>
+                  <div style="position:absolute; bottom:5px; left:7px; color:#fff; font-size:7pt; font-weight:700;">02. Graphic &amp; Jerseys</div>
+                </div>
+                <div style="position:relative; border-radius:4px; overflow:hidden; height:74px; background:#120e0d;">
+                  <img src="aset/4.jfif" alt="Outerwear" style="width:100%; height:100%; object-fit:cover; opacity:0.65;"/>
+                  <div style="position:absolute; bottom:5px; left:7px; color:#fff; font-size:7pt; font-weight:700;">03. Outerwear</div>
+                </div>
+                <div style="position:relative; border-radius:4px; overflow:hidden; height:74px; background:#120e0d;">
+                  <img src="aset/14.jpeg" alt="Bottoms" style="width:100%; height:100%; object-fit:cover; opacity:0.65;"/>
+                  <div style="position:absolute; bottom:5px; left:7px; color:#fff; font-size:7pt; font-weight:700;">04. Utility Bottoms</div>
+                </div>
+              </div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 5.</strong> Kartu divisi kapsul interaktif di halaman <code class="inline-code">collections.html</code>.</div>
+          </div>
+        </div>
+
+        <h2 class="sec-h2">4.4 Signature Spotlight &amp; Most Requested</h2>
+        <div class="grid-2" style="align-items: center;">
+          <div>
+            <div class="figure-frame" style="background: var(--bg-dark); color: #fff;">
+              <div style="display:grid; grid-template-columns:0.85fr 1.15fr; gap:10px; align-items:center;">
+                <img src="aset/flyup.jfif" alt="Signature Spotlight Flyup" style="width:100%; height:128px; object-fit:cover; border-radius:4px;" />
+                <div>
+                  <div style="font-family:var(--font-mono); font-size:6pt; color:#c5a880;">SIGNATURE PIECE // 001</div>
+                  <div style="font-family:var(--font-serif); font-size:13pt; margin:2px 0 4px;">Iconic Layered Tee</div>
+                  <div style="font-size:6.6pt; color:#a69f97; margin-bottom:6px;">320 GSM Combed Organic Cotton &middot; Tokyo Atelier</div>
+                  <div style="display:flex; gap:4px; align-items:center; margin-bottom:6px;">
+                    <span style="border:1px solid #666; padding:1px 5px; font-size:6.5pt;">S</span>
+                    <span style="background:#fff; color:#120e0d; padding:1px 5px; font-size:6.5pt; font-weight:700;">M</span>
+                    <span style="border:1px solid #666; padding:1px 5px; font-size:6.5pt;">L</span>
+                    <span style="border:1px solid #666; padding:1px 5px; font-size:6.5pt;">XL</span>
+                  </div>
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <strong style="font-family:var(--font-serif); font-size:11pt;">$75.00</strong>
+                    <span style="background:#731b2c; padding:3px 8px; border-radius:3px; font-size:6.5pt;">Add to Bag</span>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-top:8px; padding-top:7px; border-top:1px solid rgba(255,255,255,0.14); display:flex; align-items:center; gap:8px;">
+                <img src="aset/layered.jfif" alt="Most Requested Item 3" style="width:32px; height:32px; object-fit:cover; border-radius:3px;" />
+                <div style="font-size:6.8pt;"><strong>Most Requested #3:</strong> Layered Dual-Sleeve Boxy Tee (<code style="color:#c5a880;">aset/layered.jfif</code>) &mdash; $85.00</div>
+              </div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 6.</strong> Signature Spotlight (<code class="inline-code">aset/flyup.jfif</code>) dan item unggulan Most Requested (<code class="inline-code">aset/layered.jfif</code>).</div>
+          </div>
+
+          <div class="step-list">
+            <div class="step-item"><span class="step-num">1</span><div class="step-body"><h5>Periksa Spesifikasi Bahan</h5><p>Section Signature Spotlight menampilkan rincian lengkap bahan (100% Combed Organic Cotton), ketebalan (320 GSM), potongan (Boxy Dropped Shoulder), dan produksi.</p></div></div>
+            <div class="step-item"><span class="step-num">2</span><div class="step-body"><h5>Pilih Ukuran &amp; Masukkan Tas</h5><p>Tekan tombol ukuran <strong>S</strong>, <strong>M</strong>, <strong>L</strong>, atau <strong>XL</strong> lalu klik <strong>Add to Bag</strong> untuk memasukkan varian ukuran yang tepat ke keranjang.</p></div></div>
+            <div class="step-item"><span class="step-num">3</span><div class="step-body"><h5>Most Requested (#1 &ndash; #4)</h5><p>Empat produk paling diminati komunitas tampil bernomor urut (1&ndash;4) dan dapat langsung ditambahkan ke tas hanya dengan satu klik baris produk.</p></div></div>
+          </div>
+        </div>
+
+        <div class="callout-box" style="margin-top: 12px;">
+          <strong>Panduan Ukuran (Boxy &amp; Oversized Fit).</strong> Seluruh T-shirt 320 GSM dan Hoodie 480 GSM menggunakan bahu jatuh (<em>dropped shoulder</em>). Pilih ukuran normal Anda untuk siluet editorial relaks, atau turun satu ukuran untuk potongan lebih pas.
+        </div>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 6</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 7: 4.5 KERANJANG, MATA UANG & WHATSAPP + 4.6 AUDIO
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <h2 class="sec-h2" style="margin-top: 2px;">4.5 Mata Uang (<code class="inline-code">IDN Rp</code>), Keranjang &amp; Checkout WhatsApp</h2>
+        <div class="grid-2" style="align-items: start;">
+          <div>
+            <div class="figure-frame" style="background:#fff;">
+              <div style="border:1px solid var(--border-light); border-radius:4px; padding:10px;">
+                <div style="display:flex; justify-content:space-between; border-bottom:1px solid #eee; padding-bottom:5px; margin-bottom:6px; font-weight:700; font-size:8.5pt;">
+                  <span>Your Bag (2)</span><span>&times;</span>
+                </div>
+                <div style="background:#f0ece3; padding:5px 7px; border-radius:3px; font-size:6.8pt; margin-bottom:7px;">
+                  <div>&#10003; Complimentary worldwide express delivery unlocked!</div>
+                  <div style="height:3px; background:#731b2c; margin-top:3px; border-radius:2px;"></div>
+                </div>
+                <div style="display:flex; gap:8px; align-items:center; margin-bottom:8px; font-size:7.2pt;">
+                  <img src="aset/4.jfif" alt="Item" style="width:36px; height:42px; object-fit:cover; border-radius:3px;"/>
+                  <div style="flex:1;"><strong>Champs Leather Racing Jacket</strong><br/><span style="color:#666;">Crimson / Size L &middot; [ - 1 + ]</span></div>
+                  <strong>Rp 3.360.000</strong>
+                </div>
+                <div style="display:flex; justify-content:space-between; font-size:8pt; font-weight:700; border-top:1px solid #eee; padding-top:6px; margin-bottom:7px;">
+                  <span>Estimated Subtotal (IDN)</span><span>Rp 3.360.000</span>
+                </div>
+                <div style="background:#128c7e; color:#fff; text-align:center; padding:6px; border-radius:4px; font-family:var(--font-mono); font-size:7.2pt; font-weight:700;">
+                  Checkout via WhatsApp &bull; 087864530393
+                </div>
+              </div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 7.</strong> Laci keranjang belanja dengan mata uang <code class="inline-code">IDN (Rp)</code> dan tombol Checkout via WhatsApp.</div>
+          </div>
+
+          <div class="step-list">
+            <div class="step-item"><span class="step-num">1</span><div class="step-body"><h5>Pilih Mata Uang di Header</h5><p>Buka dropdown mata uang di kiri atas lalu pilih <strong>IDN (Rp)</strong>, <strong>USD ($)</strong>, <strong>EUR (&euro;)</strong>, <strong>GBP (&pound;)</strong>, atau <strong>JPY (&yen;)</strong>. Seluruh harga berubah seketika.</p></div></div>
+            <div class="step-item"><span class="step-num">2</span><div class="step-body"><h5>Tambahkan Item Tanpa Pop-up</h5><p>Saat klik <strong>+ Quick Add</strong>, laci keranjang <strong>tidak muncul otomatis terus-menerus</strong>. Hanya angka badge tas di header yang bertambah dan muncul notifikasi <em>toast</em> singkat.</p></div></div>
+            <div class="step-item"><span class="step-num">3</span><div class="step-body"><h5>Buka Tas &amp; Checkout ke WhatsApp</h5><p>Klik ikon tas belanja kapan saja untuk mengatur jumlah (<code class="inline-code">+/-</code>) atau hapus item. Tekan <strong>Checkout via WhatsApp</strong> untuk langsung membuka WhatsApp <code class="inline-code">087864530393</code>.</p></div></div>
+          </div>
+        </div>
+
+        <div class="callout-box" style="font-family: var(--font-mono); font-size: 7.4pt; background: #f8f6f0;">
+          <strong>Contoh Pesan Otomatis ke WhatsApp (6287864530393):</strong><br/>
+          *VINCULO DE AMOR — Order Request* &bull; 1. *Champs Burgundy Leather Racing Jacket* (Ukuran: L | Warna: Crimson Oxblood | Jumlah: 1 pcs | Subtotal: Rp 3.360.000) &bull; *TOTAL ESTIMASI:* Rp 3.360.000 (IDN).
+        </div>
+
+        <h2 class="sec-h2">4.6 Editorial Audio Banner ("An hour, unhurried") &amp; Concierge</h2>
+        <div class="grid-2" style="align-items: center;">
+          <div class="step-list">
+            <div class="step-item"><span class="step-num">1</span><div class="step-body"><h5>Putar Musik Kampanye MP3</h5><p>Pada section <strong>An hour, unhurried</strong> (Home &amp; Style Journal), tekan tombol ungu-marun <strong>Play: K. &ndash; Cigarettes After Sex</strong>.</p></div></div>
+            <div class="step-item"><span class="step-num">2</span><div class="step-body"><h5>Kontrol Mini Player Bar</h5><p>Bar audio muncul di bawah layar dengan animasi equalizer, tampilan durasi (<code class="inline-code">00:00 / 05:19</code>), bilah progres yang bisa diklik untuk melompat ke menit tertentu, dan tombol Pause/Close.</p></div></div>
+            <div class="step-item"><span class="step-num">3</span><div class="step-body"><h5>Asisten Concierge Chat</h5><p>Klik pil mengambang <strong>Concierge</strong> di pojok kanan bawah untuk menanyakan panduan ukuran, pengiriman DHL, jam buka Tokyo Flagship, atau kebijakan retur 30 hari.</p></div></div>
+          </div>
+          <div>
+            <div class="figure-frame" style="background: var(--bg-dark); color:#fff; padding: 8px;">
+              <div style="position:relative; border-radius:4px; overflow:hidden; height:106px;">
+                <img src="aset/iconic.jfif" alt="Unhurried Banner Iconic" style="width:100%; height:100%; object-fit:cover; object-position:center 22%; filter:brightness(0.55);" />
+                <div style="position:absolute; inset:0; padding:10px; display:flex; flex-direction:column; justify-content:center;">
+                  <div style="font-family:var(--font-mono); font-size:5.8pt; color:#c5a880;">CAMPAIGN &bull; AUDIO VISUAL</div>
+                  <div style="font-family:var(--font-serif); font-size:15pt; line-height:1.1;">An hour, unhurried</div>
+                  <div style="margin-top:6px;"><span style="background:#731b2c; padding:3px 9px; border-radius:99px; font-size:6.4pt;">&#9658; Play: K. &ndash; Cigarettes After Sex</span></div>
+                </div>
+              </div>
+              <div style="margin-top:6px; background:#1c1715; border-radius:4px; padding:5px 8px; display:flex; align-items:center; justify-content:space-between; font-family:var(--font-mono); font-size:6.3pt;">
+                <span>&#9835; K. &ndash; Cigarettes After Sex</span>
+                <span style="color:#a69f97;">01:42 / 05:19</span>
+                <span>&#10074;&#10074; Pause</span>
+              </div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 8.</strong> Banner kampanye (<code class="inline-code">aset/iconic.jfif</code>) &amp; bar pemutar audio MP3.</div>
+          </div>
+        </div>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 7</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 8: 4.7 OUR STORY, 4.8 STYLE JOURNAL, 4.9 CONTACT & ATURAN
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <h2 class="sec-h2" style="margin-top: 2px;">4.7 Halaman Our Story, Style Journal &amp; Contact</h2>
+
+        <div class="grid-3">
+          <div>
+            <div class="figure-frame" style="padding: 5px;">
+              <img src="aset/toko.jpeg" alt="Our Story Store" style="width:100%; height:82px; object-fit:cover; border-radius:4px;" />
+              <div style="padding:5px 2px 2px; font-size:7pt;"><strong>Our Story (<code class="inline-code">our-story.html</code>)</strong><br/><span class="muted">Manifesto brand, timeline 2021&ndash;2026, daftar 8 studio kolaborator, &amp; standar kain.</span></div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 9.</strong> Halaman Our Story.</div>
+          </div>
+
+          <div>
+            <div class="figure-frame" style="padding: 5px;">
+              <img src="images/journal_1.jpg" alt="Style Journal" style="width:100%; height:82px; object-fit:cover; border-radius:4px;" />
+              <div style="padding:5px 2px 2px; font-size:7pt;"><strong>Style Journal (<code class="inline-code">style-journal.html</code>)</strong><br/><span class="muted">6 esai editorial dengan filter kategori &amp; pop-up modal pembaca artikel penuh.</span></div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 10.</strong> Halaman Style Journal.</div>
+          </div>
+
+          <div>
+            <div class="figure-frame" style="padding: 5px;">
+              <img src="aset/bored.jfif" alt="Contact Flagship" style="width:100%; height:82px; object-fit:cover; border-radius:4px;" />
+              <div style="padding:5px 2px 2px; font-size:7pt;"><strong>Contact &amp; Flagship (<code class="inline-code">contact.html</code>)</strong><br/><span class="muted">Formulir WA, jam buka JST real-time, peta arah toko, &amp; FAQ Accordion.</span></div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 11.</strong> Halaman Contact &amp; The Flagship.</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="soft-card">
+            <h4>Cara Membaca Style Journal</h4>
+            <p>Masuk ke menu <strong>STYLE JOURNAL</strong>, saring artikel (<em>All Essays</em>, <em>Architecture &amp; Space</em>, <em>Materiality &amp; Craft</em>, <em>Soundtracks</em>), lalu klik <strong>Read Essay</strong> untuk membuka teks artikel lengkap di dalam modal tanpa meninggalkan halaman.</p>
+          </div>
+          <div class="soft-card">
+            <h4>Cara Menghubungi via Contact</h4>
+            <p>Di menu <strong>CONTACT</strong>, isi <em>Nama Lengkap</em>, <em>Email</em>, pilih <em>Topik</em>, dan tulis pesan lalu klik <strong>Send via WhatsApp</strong>. Anda juga bisa langsung menekan tombol <strong>Chat via WhatsApp</strong> di kartu Private Concierge.</p>
+          </div>
+        </div>
+
+        <h2 class="sec-h2">Ringkasan Aturan Sistem &amp; Konversi Mata Uang</h2>
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 28%;">Aturan Sistem</th>
+              <th>Ketentuan Implementasi (<code class="inline-code">script.js</code>)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Basis Harga &amp; Kurs</strong></td><td>Harga dasar produk disimpan dalam <code class="inline-code">USD</code> melalui atribut <code class="inline-code">data-usd-price</code> dan dikonversi otomatis ke 5 mata uang.</td></tr>
+            <tr><td><strong>Daftar Nilai Kurs Bawaan</strong></td><td><code class="inline-code">USD: 1.0</code> &middot; <code class="inline-code">IDN/IDR: Rp 16.000</code> &middot; <code class="inline-code">EUR: 0.92</code> &middot; <code class="inline-code">GBP: 0.79</code> &middot; <code class="inline-code">JPY: 155.0</code>.</td></tr>
+            <tr><td><strong>Ambang Gratis Ongkir</strong></td><td>Subtotal keranjang mencapai <strong>$150 USD</strong> (atau Rp 2.400.000) membuka status gratis ongkir ekspres global.</td></tr>
+            <tr><td><strong>Perilaku Tambah Barang</strong></td><td>Menekan <em>+ Quick Add</em> menambah jumlah item di keranjang dan menampilkan notifikasi <em>toast</em> 3,2 detik tanpa membuka laci keranjang otomatis.</td></tr>
+            <tr><td><strong>Persistensi Data</strong></td><td>Isi tas belanja, pilihan mata uang, dan wishlist disimpan di <code class="inline-code">localStorage</code> browser selama halaman aktif dibuka di browser yang sama.</td></tr>
+            <tr><td><strong>Status Toko Shibuya</strong></td><td>Indikator <em>OPEN NOW / FLAGSHIP CLOSED</em> dihitung otomatis berdasarkan waktu real-time UTC+9 (Tokyo JST, buka 11.00&ndash;20.00 JST).</td></tr>
+            <tr><td><strong>Kebijakan Retur</strong></td><td>Tersedia jaminan penukaran dan retur 30 hari untuk item yang belum dipakai dengan label arsip asli masih terpasang.</td></tr>
+          </tbody>
+        </table>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 8</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 9: BAB 5 - PANDUAN PENGELOLA WEBSITE & SERVER LOKAL
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <div class="chapter-eyebrow">Bab 05 &middot; Untuk Pengelola / Pemilik</div>
+        <h1 class="page-h1">Panduan Pengelolaan &amp; Server Lokal</h1>
+
+        <p class="lead">
+          Karena website <strong>VINCULO DE AMOR</strong> dibangun sebagai aplikasi web statis yang ringkas dan bebas ketergantungan database berat, pemilik website dapat memperbarui foto produk, harga, kurs mata uang, hingga nomor WhatsApp tujuan langsung dari folder proyek <code class="inline-code">vinculodeamor</code>.
+        </p>
+
+        <h2 class="sec-h2">5.1 Menjalankan Server Lokal (<code class="inline-code">serve.ps1</code>)</h2>
+        <div class="grid-2">
+          <div class="step-list">
+            <div class="step-item"><span class="step-num">1</span><div class="step-body"><h5>Buka Terminal di Folder Proyek</h5><p>Arahkan PowerShell ke direktori <code class="inline-code">c:\Users\user\OneDrive\Documents\vinculodeamor</code>.</p></div></div>
+            <div class="step-item"><span class="step-num">2</span><div class="step-body"><h5>Jalankan Skrip Server</h5><p>Ketik perintah: <code class="inline-code">powershell -ExecutionPolicy Bypass -File .\serve.ps1</code> hingga muncul pesan <em>"Server listening at http://localhost:8080/"</em>.</p></div></div>
+            <div class="step-item"><span class="step-num">3</span><div class="step-body"><h5>Akses Website di Browser</h5><p>Buka <code class="inline-code">http://localhost:8080/</code> di Chrome/Edge. Menggunakan server lokal memastikan foto <code class="inline-code">.jfif</code>, audio <code class="inline-code">.mp3</code>, dan penyimpanan <code class="inline-code">localStorage</code> berjalan sempurna.</p></div></div>
+          </div>
+          <div>
+            <div class="figure-frame" style="background: #1a1615; color: #f6f3ec; font-family: var(--font-mono); font-size: 7.2pt; line-height: 1.55;">
+              <div style="color:#c5a880; margin-bottom:4px;">vinculodeamor/</div>
+              <div>&#9500;&#9472; index.html <span style="color:#a69f97;">(Beranda)</span></div>
+              <div>&#9500;&#9472; see-the-product.html <span style="color:#a69f97;">(23 Produk)</span></div>
+              <div>&#9500;&#9472; collections.html &middot; our-story.html</div>
+              <div>&#9500;&#9472; style-journal.html &middot; contact.html</div>
+              <div>&#9500;&#9472; styles.css &middot; script.js &middot; serve.ps1</div>
+              <div>&#9500;&#9472; aset/ <span style="color:#a69f97;">(1..23, foto.png, flyup/iconic/bored/layered.jfif, K.mp3)</span></div>
+              <div>&#9492;&#9472; images/ <span style="color:#a69f97;">(journal_1..3.jpg, cadangan)</span></div>
+            </div>
+            <div class="figure-caption"><strong>Gambar 12.</strong> Struktur direktori dan penempatan aset di folder <code class="inline-code">vinculodeamor</code>.</div>
+          </div>
+        </div>
+
+        <h2 class="sec-h2">5.2 Panduan Mengubah Data Produk, Harga &amp; WhatsApp</h2>
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 26%;">Kebutuhan Pembaruan</th>
+              <th style="width: 24%;">Berkas Tujuan</th>
+              <th>Langkah Pengeditan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Ganti / Tambah Foto Produk</strong></td><td><code class="inline-code">aset/</code>, <code class="inline-code">index.html</code>, <code class="inline-code">see-the-product.html</code></td><td>Simpan foto ke folder <code class="inline-code">aset/</code>, lalu ubah atribut <code class="inline-code">src="aset/namafile.jfif"</code> dan <code class="inline-code">data-img="aset/namafile.jfif"</code> pada kartu produk.</td></tr>
+            <tr><td><strong>Ubah Harga Produk</strong></td><td><code class="inline-code">index.html</code> &amp; <code class="inline-code">see-the-product.html</code></td><td>Ubah angka USD pada <code class="inline-code">data-price="85"</code> (di tombol Quick Add) dan <code class="inline-code">data-usd-price="85"</code> (di label harga).</td></tr>
+            <tr><td><strong>Ubah Kurs Mata Uang</strong></td><td><code class="inline-code">script.js</code> (baris 12&ndash;19)</td><td>Sesuaikan angka <code class="inline-code">rate</code> pada objek <code class="inline-code">currencyRates</code> (misal mengubah <code class="inline-code">IDN: { symbol: 'Rp ', rate: 16000.0 }</code>).</td></tr>
+            <tr><td><strong>Ganti Nomor WhatsApp</strong></td><td><code class="inline-code">script.js</code> &amp; <code class="inline-code">contact.html</code></td><td>Ubah nilai <code class="inline-code">phoneNumber = '6287864530393'</code> di blok Checkout dan Contact Inquiry Form pada <code class="inline-code">script.js</code> serta teks di <code class="inline-code">contact.html</code>.</td></tr>
+            <tr><td><strong>Ganti Lagu Kampanye</strong></td><td><code class="inline-code">aset/</code>, <code class="inline-code">index.html</code>, <code class="inline-code">style-journal.html</code></td><td>Letakkan file MP3 baru di <code class="inline-code">aset/</code> dan perbarui atribut <code class="inline-code">src</code> pada tag <code class="inline-code">&lt;audio id="campaignAudio"&gt;</code>.</td></tr>
+          </tbody>
+        </table>
+
+        <div class="callout-box">
+          <strong>Catatan Penting Format Gambar.</strong> Server lokal (<code class="inline-code">serve.ps1</code>) sudah dikonfigurasi untuk mengenali ekstensi <code class="inline-code">.jfif</code> sebagai <code class="inline-code">image/jpeg</code> bersama <code class="inline-code">.jpg</code>, <code class="inline-code">.jpeg</code>, <code class="inline-code">.png</code>, dan <code class="inline-code">.webp</code>. Pastikan nama ekstensi di kode HTML sama persis dengan file di dalam folder <code class="inline-code">aset/</code>.
+        </div>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 9</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 10: BAB 6 - KATALOG PRODUK LENGKAP (23 ITEM · 5 KATEGORI)
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <div class="chapter-eyebrow">Bab 06 &middot; 23 Item &middot; 5 Kategori</div>
+        <h1 class="page-h1">Katalog Produk dan Harga</h1>
+
+        <div class="grid-3" style="margin: 6px 0 8px;">
+          <div class="cat-box">
+            <div class="cat-box-head"><h4>Tees &amp; Jerseys</h4><span>9 item</span></div>
+            <div class="cat-price-pill">$65 &ndash; $118 &approx; Rp 1,04jt &ndash; 1,89jt</div>
+            <ul class="cat-list">
+              <li>2. Striped Resort Shirt ($95)</li>
+              <li>5. Club Stripe Jersey ($115)</li>
+              <li>8. Heavyweight Mesh Jersey ($90)</li>
+              <li>11. Fitted Ribbed Crop Tee ($65)</li>
+              <li>12. Cross Cap &amp; Striped Shirt ($98) <span class="best-tag">BEST</span></li>
+              <li>17. Charcoal Mesh #5 Jersey ($92)</li>
+              <li>18. Emerald &amp; Gold Grid Jersey ($118)</li>
+              <li>20. Crimson Mesh #19 Jersey ($96)</li>
+              <li>22. Asymmetric Knit &amp; Shield ($115)</li>
+            </ul>
+          </div>
+
+          <div class="cat-box">
+            <div class="cat-box-head"><h4>Hoodies &amp; Knits</h4><span>2 item</span></div>
+            <div class="cat-price-pill">$115 &ndash; $140 &approx; Rp 1,84jt &ndash; 2,24jt</div>
+            <ul class="cat-list">
+              <li>1. Olive Waffle Knit &amp; Beanie ($115)</li>
+              <li>13. Heavy French Terry Hoodie ($140) <span class="best-tag">TOP #1</span></li>
+            </ul>
+            <div style="margin-top:10px; border-top:1px solid #eee; padding-top:8px;">
+              <div class="cat-box-head"><h4>Outerwear</h4><span>2 item</span></div>
+              <div class="cat-price-pill">$185 &ndash; $210 &approx; Rp 2,96jt &ndash; 3,36jt</div>
+              <ul class="cat-list">
+                <li>4. Champs Leather Racing ($210) <span class="best-tag">NEW</span></li>
+                <li>6. Contrast Stitch Utility Jacket ($185)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="cat-box">
+            <div class="cat-box-head"><h4>Bottoms</h4><span>5 item</span></div>
+            <div class="cat-price-pill">$110 &ndash; $155 &approx; Rp 1,76jt &ndash; 2,48jt</div>
+            <ul class="cat-list">
+              <li>3. Washed Denim Baggy Jorts ($110)</li>
+              <li>7. Raw Selvedge Wide Denim ($145)</li>
+              <li>9. Vegan Leather Slouch Cargo ($155)</li>
+              <li>14. Drawcord Parachute Cargo ($150) <span class="best-tag">TOP #2</span></li>
+              <li>15. Vintage Wide Denim &amp; Scarf ($148)</li>
+            </ul>
+            <div style="margin-top:8px; border-top:1px solid #eee; padding-top:7px;">
+              <div class="cat-box-head"><h4>Spotlight &amp; Most Req.</h4><span>Eksklusif</span></div>
+              <ul class="cat-list">
+                <li>&bull; Iconic Layered Tee (<code class="inline-code">flyup.jfif</code>) &mdash; $75</li>
+                <li>&bull; Layered Dual-Sleeve (<code class="inline-code">layered.jfif</code>) &mdash; $85</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="cat-box" style="margin-bottom: 8px;">
+          <div class="cat-box-head"><h4>Accessories &amp; Footwear</h4><span>5 item &middot; Kapsul Pelengkap &amp; Koleksi Kaki</span></div>
+          <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; font-size:7.6pt;">
+            <div><strong>10.</strong> Crimson Acetate Shades ($125 / Rp 2.000.000)</div>
+            <div><strong>16.</strong> Crystal Crescent Mini Bag ($160 / Rp 2.560.000)</div>
+            <div><strong>19.</strong> Crimson Suede Speedcat ($135 / Rp 2.160.000)</div>
+            <div><strong>21.</strong> Mystic Red Air Max 95 ($195 / Rp 3.120.000)</div>
+            <div><strong>23.</strong> Tortoiseshell Cat-Eye Shades ($130 / Rp 2.080.000)</div>
+            <div style="color:var(--accent-burgundy); font-weight:600;">Seluruh harga memakai kurs patokan Rp 16.000 / US$1</div>
+          </div>
+        </div>
+
+        <h2 class="sec-h2" style="margin-top: 8px;">Layanan &amp; Keunggulan Toko</h2>
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 28%;">Layanan</th>
+              <th>Keterangan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Multi-Currency Converter</strong></td><td>Harga otomatis tampil dalam Rupiah (<code class="inline-code">IDN</code>), USD, EUR, GBP, atau JPY sesuai pilihan di header.</td></tr>
+            <tr><td><strong>Direct WhatsApp Order</strong></td><td>Checkout mengirimkan daftar produk lengkap beserta mata uang aktif langsung ke <code class="inline-code">087864530393</code>.</td></tr>
+            <tr><td><strong>Worldwide Express</strong></td><td>Gratis ongkos kirim ekspres internasional via DHL/FedEx untuk pembelanjaan di atas $150.</td></tr>
+            <tr><td><strong>30-Day Returns</strong></td><td>Pengembalian atau penukaran ukuran dalam 30 hari untuk item belum terpakai dengan tag asli.</td></tr>
+            <tr><td><strong>Shibuya Flagship &amp; Lounge</strong></td><td>Showroom fisik di Shibuya-ku Tokyo dengan status buka real-time JST dan ruang dengar audio.</td></tr>
+          </tbody>
+        </table>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 10</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HALAMAN 11: BAB 7 - BANTUAN, FAQ & REFERENSI
+         ========================================================= -->
+    <section class="page">
+      <div class="page-inner">
+        <div class="running-header">
+          <div class="rh-brand"><span class="rh-badge">VA</span><span class="rh-title">VINCULO DE AMOR</span></div>
+          <div class="rh-right">Manual Book Vinculo De Amor &middot; Contemporary Streetwear &amp; Archive</div>
+        </div>
+
+        <div class="chapter-eyebrow">Bab 07 &middot; Bantuan</div>
+        <h1 class="page-h1">Cetak PDF, FAQ, dan Referensi</h1>
+
+        <h2 class="sec-h2" style="margin-top: 4px;">Menyimpan Buku Panduan Menjadi Berkas PDF</h2>
+        <p class="lead">
+          Buku panduan ini dirancang berukuran standar <strong>A4 (210 &times; 297 mm)</strong>. Untuk menyimpannya sebagai berkas <code class="inline-code">.pdf</code>, klik tombol <strong>Cetak / Simpan PDF (A4)</strong> di pojok kanan atas halaman (atau tekan <code class="inline-code">Ctrl + P</code>), pilih tujuan <strong>Save as PDF</strong>, atur ukuran kertas ke <strong>A4</strong>, dan aktifkan opsi <strong>Background graphics</strong> agar warna gelap sampul dan tabel ikut tercetak rapi.
+        </p>
+
+        <h2 class="sec-h2">Pertanyaan yang Sering Muncul (FAQ)</h2>
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th style="width: 34%;">Pertanyaan</th>
+              <th>Jawaban</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Mengapa saat klik + Quick Add keranjang tidak langsung terbuka?</strong></td><td>Sesuai desain kenyamanan belanja, menambah item hanya memperbarui angka badge tas dan menampilkan toast singkat agar Anda bisa terus menelusuri katalog tanpa terganggu pop-up.</td></tr>
+            <tr><td><strong>Bagaimana cara melanjutkan ke pembayaran?</strong></td><td>Klik ikon tas belanja di pojok kanan atas header, periksa item dan ukuran Anda, lalu tekan tombol <strong>Checkout via WhatsApp</strong> untuk langsung mengirim format pesanan ke <code class="inline-code">087864530393</code>.</td></tr>
+            <tr><td><strong>Apakah pilihan Rupiah (<code class="inline-code">IDN Rp</code>) tetap aktif saat pindah halaman?</strong></td><td>Ya. Pilihan mata uang, daftar produk di keranjang, dan wishlist disimpan otomatis di <code class="inline-code">localStorage</code> browser sehingga tetap sinkron di seluruh 6 halaman website.</td></tr>
+            <tr><td><strong>Mengapa gambar <code class="inline-code">.jfif</code> atau audio MP3 tidak berjalan bila dibuka langsung via file explorer?</strong></td><td>Browser membatasi beberapa fitur lokal bila dibuka lewat protokol <code class="inline-code">file://</code>. Jalankan <code class="inline-code">serve.ps1</code> lalu buka melalui <code class="inline-code">http://localhost:8080/</code>.</td></tr>
+            <tr><td><strong>Bagaimana cara memilih ukuran untuk potongan boxy/oversized?</strong></td><td>Pilih ukuran normal Anda untuk jatuhan bahu relaks khas editorial, atau turun 1 ukuran jika menginginkan potongan yang lebih pas di badan.</td></tr>
+            <tr><td><strong>Bagaimana cara merawat kain katun 320/480 GSM?</strong></td><td>Cuci terbalik menggunakan air dingin dan deterjen lembut; hindari mesin pengering bersuhu tinggi agar struktur serat dan warna mineral wash awet.</td></tr>
+          </tbody>
+        </table>
+
+        <h2 class="sec-h2">Referensi &amp; Tautan Proyek</h2>
+        <table class="doc-table">
+          <tbody>
+            <tr><td style="width: 28%;"><strong>Website Lokal</strong></td><td><code class="inline-code">http://localhost:8080/</code> (<code class="inline-code">index.html</code>)</td></tr>
+            <tr><td><strong>Halaman Katalog</strong></td><td><code class="inline-code">http://localhost:8080/see-the-product.html</code> &middot; <code class="inline-code">collections.html</code></td></tr>
+            <tr><td><strong>Halaman Editorial &amp; Info</strong></td><td><code class="inline-code">our-story.html</code> &middot; <code class="inline-code">style-journal.html</code> &middot; <code class="inline-code">contact.html</code></td></tr>
+            <tr><td><strong>WhatsApp Order &amp; Concierge</strong></td><td><code class="inline-code">https://wa.me/6287864530393</code> (+62 878-6453-0393)</td></tr>
+            <tr><td><strong>Soundtrack Resmi</strong></td><td><code class="inline-code">aset/K. - Cigarettes After Sex.mp3</code> (Durasi 05:19)</td></tr>
+          </tbody>
+        </table>
+
+        <div class="running-footer">
+          <span>&copy; 2026 Universitas Sugeng Hartono &middot; Inez Eka Putri</span>
+          <span>Halaman 11</span>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
